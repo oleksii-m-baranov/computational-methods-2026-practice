@@ -1,47 +1,73 @@
 import json
-from pathlib import Path
+import os
 
 import config
 
 
-class TaskState:
-    def __init__(self, task_id):
-        self.task_id = str(task_id)
-        self.records = []
+def shorten(text, limit):
+    if len(text) > limit:
+        return text[:limit] + "..."
 
-        self.path = Path("state") / f"{self.task_id}.json"
-        self.path.parent.mkdir(parents=True, exist_ok=True)
+    return text
+
+
+class TaskState:
+
+    def __init__(self, task_id):
+        self.task_id = task_id
+        self.results = []
 
     def record(self, name, args_raw, result):
-        item = {
-            "tool": str(name),
-            "arguments": str(args_raw),
-            "result": str(result)
-        }
 
-        self.records.append(item)
+        self.results.append({
+            "tool": name,
+            "args": json.loads(args_raw),
+            "result": result
+        })
+
         self.save()
 
     def save(self):
-        with open(self.path, "w", encoding="utf-8") as file:
+
+        os.makedirs("state", exist_ok=True)
+
+        with open(
+            f"state/{self.task_id}.json",
+            "w",
+            encoding="utf-8"
+        ) as f:
+
             json.dump(
-                self.records,
-                file,
+                self.results,
+                f,
                 ensure_ascii=False,
                 indent=2
             )
 
+    def format_item(self, item):
+
+        args = json.dumps(
+            item["args"],
+            ensure_ascii=False
+        )
+
+        result = shorten(
+            item["result"],
+            config.STATE_RESULT_CHARS
+        )
+
+        return f"- {item['tool']}({args}) -> {result}"
+
     def render(self):
-        lines = []
 
-        for item in self.records:
-            result = item["result"]
+        if not self.results:
+            return None
 
-            if len(result) > config.STATE_RESULT_CHARS:
-                result = result[:config.STATE_RESULT_CHARS] + "..."
+        lines = [
+            "Результати вже виконаних викликів (збережені програмою):"
+        ]
 
-            lines.append(
-                f"- {item['tool']}({item['arguments']}) -> {result}"
-            )
+        for item in self.results:
+            lines.append(self.format_item(item))
 
         return "\n".join(lines)

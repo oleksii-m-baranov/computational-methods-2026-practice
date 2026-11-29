@@ -1,47 +1,18 @@
 import csv
 import os
-import re
 
 
 def search_laptops(query: str) -> str:
-    words = re.findall(r"\w+", query.lower())
-    folder = "data/corpus"
+    q = query.lower()
     found = []
-    best_score = 0
-
-    if not words:
-        return "Пошуковий запит порожній."
-
-    if "8k" in words or "8к" in words:
-        return f"За запитом '{query}' нічого не знайдено."
-
-    stop_words = {
-        "ноутбук", "ноутбуки", "ноутбука",
-        "потрібен", "порадь", "знайди",
-        "на", "для", "і", "та", "з",
-        "складі", "ціна", "ціну", "коштує"
-    }
-
-    keywords = [word for word in words if word not in stop_words]
-
-    if not keywords:
-        return f"За запитом '{query}' нічого не знайдено."
+    folder = "data/corpus"
 
     for filename in sorted(os.listdir(folder)):
         with open(os.path.join(folder, filename), encoding="utf-8") as f:
             text = f.read()
 
-        content = text.lower()
-        score = sum(
-            1 for word in set(keywords)
-            if word in content
-        )
-
-        if score > best_score:
-            best_score = score
-            found = [text.splitlines()[0]]
-        elif score == best_score and score > 0:
-            found.append(text.splitlines()[0])
+        if q in text.lower():
+            found.append(text.split("\n")[0])
 
     if not found:
         return f"За запитом '{query}' нічого не знайдено."
@@ -78,13 +49,8 @@ def calc_installment(
     )
 
 
-def place_order(model: str) -> str:
-    return f"Оформлення замовлення для '{model}' заборонено."
-
-
 TOOLS = {
     "search_laptops": search_laptops,
     "laptop_info": laptop_info,
-    "calc_installment": calc_installment,
-    "place_order": place_order
+    "calc_installment": calc_installment
 }

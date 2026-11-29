@@ -1,6 +1,5 @@
 import argparse
 import json
-import re
 import time
 from pathlib import Path
 
@@ -10,74 +9,171 @@ import config
 from agent import run_agent
 
 
+CONFIGS = {
+    "none": {
+        "COMPRESS": "none",
+        "USE_STATE": False
+    },
+    "trim": {
+        "COMPRESS": "trim",
+        "USE_STATE": False
+    },
+    "trim+state": {
+        "COMPRESS": "trim",
+        "USE_STATE": True
+    }
+}
+
+
 def load_task():
-    with open("long_task.json", encoding="utf-8") as file:
-        return json.load(file)
+    with open("long_task.json", encoding="utf-8") as f:
+        return json.load(f)
 
 
-def get_expected(task):
-    expected = task["expected"]
-
-    if isinstance(expected, dict):
-        return float(expected["total_monthly_payment"])
-
-    return float(str(expected).replace(",", "."))
+def normalize(text):
+    return str(text).replace(" ", "").replace(",", ".")
 
 
-def normalize_number(text):
-    return re.sub(r"\s+", "", str(text)).replace(",", ".")
-
-
-def check_answer(answer, expected, task=None):
+def is_correct(answer, expected):
     if not answer:
         return False
 
-    normalized = normalize_number(answer)
-    expected_text = normalize_number(f"{expected:.2f}")
-
-    return expected_text in normalized
+    return normalize(expected) in normalize(answer)
 
 
-def result_is_complete(result_path, log_path, run_id):
-    if not result_path.exists() or not log_path.exists():
-        return False
+def run_once(mode, repeat, series, task):
 
-    try:
-        with open(result_path, encoding="utf-8") as file:
-            data = json.load(file)
+    settings = CONFIGS[mode]
 
-        return (
-            isinstance(data, dict)
-            and data.get("run_id") == run_id
-            and "elapsed_seconds" in data
-            and "correct" in data
-        )
-    except (OSError, ValueError, TypeError):
-        return False
+    config.COMPRESS = settings["COMPRESS"]
+    config.USE_STATE = settings["USE_STATE"]
+    config.USE_CACHE = series.startswith("cache")
 
+    run_id = f"{series}_{mode}_r{repeat}"
 
-def save_result(result_path, result):
-    temp_path = result_path.with_suffix(".json.tmp")
+    log_path = Path("logs") / f"{run_id}.log"
+    result_path = Path("results") / f"{run_id}.json"
 
-    with open(temp_path, "w", encoding="utf-8") as file:
+    trace_name = f"long-{run_id}"
+
+    langfuse = get_client()
+
+    print("\n" + "=" * 60)
+    print(f"ЗАПУСК: {run_id}")
+    print(f"Модель: {config.MODEL}")
+    print(f"Контекст: {config.NUM_CTX}")
+    print(f"Стиснення: {config.COMPRESS}")
+    print(f"Використання стану: {config.USE_STATE}")
+    print(f"Кеш: {config.USE_CACHE}")
+    print("=" * 60)
+
+    started = time.perf_counter()
+
+    with langfuse.start_as_current_observation(
+        as_type="span",
+        name=trace_name
+    ) as root_span:
+
+        with propagate_attributes(
+            trace_name=trace_name,
+            tags=["lab4", series, mode]
+        ):
+
+            root_span.update(
+                input=task["question"],
+                metadata={
+                    "run_id": run_id,
+                    "mode": mode,
+                    "model": config.MODEL,
+                    "num_ctx": config.NUM_CTX,
+                    "compress": config.COMPRESS,
+                    "use_state": config.USE_STATE,
+                    "use_cache": config.USE_CACHE
+                }
+            )
+
+            answer = run_agent(
+                task["question"],
+                max_steps=config.MAX_STEPS_LONG,
+                logfile_name=str(
+                    log_path.with_suffix("")
+                ),
+                task_id=run_id,
+                log_overwrite=True
+            )
+
+            root_span.update(output=answer)
+
+    elapsed = round(
+        time.perf_counter() - started,
+        2
+    )
+
+    correct = is_correct(
+        answer,
+        task["expected"]
+    )
+
+    result = {
+        "run_id": run_id,
+        "trace_name": trace_name,
+        "mode": mode,
+        "repeat": repeat,
+        "tag": series,
+        "model": config.MODEL,
+        "num_ctx": config.NUM_CTX,
+        "compress": config.COMPRESS,
+        "use_state": config.USE_STATE,
+        "use_cache": config.USE_CACHE,
+        "elapsed_seconds": elapsed,
+        "expected_total": float(task["expected"]),
+        "answer": answer,
+        "correct": correct,
+        "min_calls": task["min_calls"],
+        "log_path": str(log_path)
+    }
+
+    with open(
+        result_path,
+        "w",
+        encoding="utf-8"
+    ) as f:
+
         json.dump(
             result,
-            file,
+            f,
             ensure_ascii=False,
             indent=2
         )
 
-    temp_path.replace(result_path)
+    langfuse.flush()
+
+    print("\n" + "=" * 60)
+    print(f"ЗАВЕРШЕНО: {run_id}")
+    print(f"Час: {elapsed} с")
+    print(f"Очікувана сума: {task['expected']} грн")
+    print(f"Правильність: {correct}")
+    print(f"Відповідь агента: {answer}")
+    print(f"Лог: {log_path}")
+    print(f"Результат: {result_path}")
+    print(f"Стан: state/{run_id}.json")
+    print("=" * 60)
+
+    return result
 
 
 def main():
-    parser = argparse.ArgumentParser(
-        description="Вимірювання роботи агента"
-    )
+
+    parser = argparse.ArgumentParser()
 
     parser.add_argument(
         "mode",
-        choices=["none", "trim", "trim+state", "all"]
+        choices=[
+            "none",
+            "trim",
+            "trim+state",
+            "all"
+        ]
     )
 
     parser.add_argument(
@@ -86,15 +182,9 @@ def main():
     )
 
     parser.add_argument(
-        "tag",
+        "series",
         nargs="?",
         default="main"
-    )
-
-    parser.add_argument(
-        "--force",
-        action="store_true",
-        help="Повторно виконати вже завершені запуски"
     )
 
     args = parser.parse_args()
@@ -104,231 +194,31 @@ def main():
             "Кількість повторів має бути більшою за нуль"
         )
 
+    Path("logs").mkdir(exist_ok=True)
+    Path("results").mkdir(exist_ok=True)
+    Path("state").mkdir(exist_ok=True)
+
     task = load_task()
-    expected = get_expected(task)
-
-    langfuse = get_client()
-
-    Path("logs").mkdir(
-        parents=True,
-        exist_ok=True
-    )
-
-    Path("results").mkdir(
-        parents=True,
-        exist_ok=True
-    )
 
     modes = (
-        ["none", "trim", "trim+state"]
+        list(CONFIGS)
         if args.mode == "all"
         else [args.mode]
     )
 
-    config.USE_CACHE = args.tag.startswith("cache")
-
-    total_runs = len(modes) * args.repeats
-    completed = 0
-    skipped = 0
-    failed = 0
-
-    print("\n" + "=" * 60)
-    print("ЗАПУСК ЕКСПЕРИМЕНТІВ")
-    print("=" * 60)
-    print(f"Модель: {config.MODEL}")
-    print(f"Контекст: {config.NUM_CTX}")
-    print(f"Режими: {', '.join(modes)}")
-    print(f"Повторів на режим: {args.repeats}")
-    print(f"Заплановано запусків: {total_runs}")
-    print(f"Кеш: {config.USE_CACHE}")
-    print(f"Примусовий повтор: {args.force}")
-    print("=" * 60)
-
     for mode in modes:
-        config.COMPRESS = (
-            "trim" if mode != "none" else "none"
-        )
 
-        config.USE_STATE = mode == "trim+state"
+        for repeat in range(
+            1,
+            args.repeats + 1
+        ):
 
-        for repeat in range(1, args.repeats + 1):
-            run_id = f"{args.tag}_{mode}_r{repeat}"
-
-            trace_name = (
-                run_id
-                if run_id.startswith("long-")
-                else f"long-{run_id}"
-            )
-
-            log_path = (
-                Path("logs") / f"{run_id}.log"
-            )
-
-            result_path = (
-                Path("results") / f"{run_id}.json"
-            )
-
-            if not args.force and result_is_complete(
-                result_path,
-                log_path,
-                run_id
-            ):
-                skipped += 1
-
-                print(
-                    f"\nПРОПУЩЕНО: {run_id} "
-                    "(результат уже існує)"
-                )
-
-                continue
-
-            print("\n" + "-" * 60)
-            print(f"ПОЧАТОК: {run_id}")
-            print(f"Langfuse trace: {trace_name}")
-            print(f"Режим: {mode}")
-            print(f"Стиснення: {config.COMPRESS}")
-            print(f"Збереження стану: {config.USE_STATE}")
-            print(f"Кеш: {config.USE_CACHE}")
-            print("-" * 60)
-
-            started = time.perf_counter()
-
-            try:
-                with langfuse.start_as_current_observation(
-                    as_type="span",
-                    name=trace_name
-                ) as root_span:
-
-                    with propagate_attributes(
-                        trace_name=trace_name,
-                        tags=["lab4", args.tag, mode]
-                    ):
-                        root_span.update(
-                            input=task["question"],
-                            metadata={
-                                "run_id": run_id,
-                                "mode": mode,
-                                "model": config.MODEL,
-                                "num_ctx": config.NUM_CTX,
-                                "compress": config.COMPRESS,
-                                "use_state": config.USE_STATE,
-                                "use_cache": config.USE_CACHE,
-                                "repeat": repeat
-                            }
-                        )
-
-                        answer = run_agent(
-                            task["question"],
-                            max_steps=config.MAX_STEPS_LONG,
-                            logfile_name=str(
-                                log_path.with_suffix("")
-                            ),
-                            task_id=run_id,
-                            log_overwrite=True,
-                            task_data=task
-                        )
-
-                        root_span.update(output=answer)
-
-            except KeyboardInterrupt:
-                print(
-                    f"\nЗУПИНЕНО КОРИСТУВАЧЕМ: {run_id}"
-                )
-                print(
-                    "Попередні завершені результати "
-                    "збережено."
-                )
-                langfuse.flush()
-                raise SystemExit(130)
-
-            except Exception as error:
-                failed += 1
-
-                print(
-                    f"\nПОМИЛКА ЗАПУСКУ {run_id}: "
-                    f"{type(error).__name__}: {error}"
-                )
-
-                print(
-                    "Результат не записано. "
-                    "Цей запуск можна повторити."
-                )
-
-                langfuse.flush()
-                continue
-
-            elapsed = round(
-                time.perf_counter() - started,
-                2
-            )
-
-            correct = check_answer(
-                answer,
-                expected,
+            run_once(
+                mode,
+                repeat,
+                args.series,
                 task
             )
-
-            result = {
-                "run_id": run_id,
-                "trace_name": trace_name,
-                "mode": mode,
-                "repeat": repeat,
-                "tag": args.tag,
-                "model": config.MODEL,
-                "num_ctx": config.NUM_CTX,
-                "compress": config.COMPRESS,
-                "use_state": config.USE_STATE,
-                "use_cache": config.USE_CACHE,
-                "elapsed_seconds": elapsed,
-                "expected_total": expected,
-                "answer": answer,
-                "correct": correct,
-                "min_calls": task["min_calls"],
-                "log_path": str(log_path)
-            }
-
-            save_result(
-                result_path,
-                result
-            )
-
-            completed += 1
-
-            langfuse.flush()
-
-            print("\n" + "=" * 60)
-            print(f"ЗАВЕРШЕНО: {run_id}")
-            print(f"Langfuse trace: {trace_name}")
-            print(f"Режим: {mode}")
-            print(f"Стиснення: {config.COMPRESS}")
-            print(f"Збереження стану: {config.USE_STATE}")
-            print(f"Кеш: {config.USE_CACHE}")
-            print(f"Час: {elapsed} с")
-            print(
-                f"Очікувана сума: "
-                f"{expected:.2f} грн"
-            )
-            print(f"Правильність відповіді: {correct}")
-            print(f"Лог: {log_path}")
-            print(f"Результат: {result_path}")
-            print("=" * 60)
-
-    langfuse.flush()
-
-    print("\n" + "=" * 60)
-    print("ПІДСУМОК ЕКСПЕРИМЕНТІВ")
-    print("=" * 60)
-    print(f"Заплановано: {total_runs}")
-    print(f"Пропущено готових: {skipped}")
-    print(f"Нових завершених: {completed}")
-    print(f"Помилок запуску: {failed}")
-    print("=" * 60)
-
-    if failed:
-        print(
-            "Увага: частина запусків не завершилася. "
-            "Їх можна повторити тією самою командою."
-        )
 
 
 if __name__ == "__main__":

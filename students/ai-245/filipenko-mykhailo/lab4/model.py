@@ -7,13 +7,8 @@ from schemas import SCHEMAS
 from cache import ask_model
 
 
-# Одна додаткова спроба після помилки сервера.
 MAX_SERVER_RETRIES = 1
-
-# Затримка перед повторною спробою.
 RETRY_DELAY = 1
-
-# Максимальне очікування однієї відповіді Ollama.
 REQUEST_TIMEOUT = 60.0
 
 
@@ -26,6 +21,7 @@ client = OpenAI(
 
 
 def call_model(messages, step, logger):
+
     request = {
         "model": config.MODEL,
         "messages": messages,
@@ -40,25 +36,54 @@ def call_model(messages, step, logger):
     }
 
     for attempt in range(MAX_SERVER_RETRIES + 1):
+
         try:
+
             if config.USE_CACHE:
+
                 response, from_cache = ask_model(
                     client,
                     **request
                 )
+
+                logger.info(
+                    f"  КЕШ: {'HIT' if from_cache else 'MISS'}"
+                )
+
             else:
+
                 response = client.chat.completions.create(
                     **request
                 )
+
                 from_cache = False
 
-            logger.info(
-                f"  КЕШ: {'HIT' if from_cache else 'MISS'}"
-            )
+                logger.info(
+                    "  КЕШ: ВИМКНЕНО"
+                )
+
+            # Діагностика фактичної відповіді моделі.
+            if response.choices:
+
+                choice = response.choices[0]
+                message = choice.message
+
+                logger.info(
+                    f"  FINISH_REASON: {choice.finish_reason}"
+                )
+
+                logger.info(
+                    f"  TOOL_CALLS: {len(message.tool_calls or [])}"
+                )
+
+                logger.info(
+                    f"  CONTENT: {message.content!r}"
+                )
 
             return response, from_cache
 
         except Exception as error:
+
             logger.error(
                 f"--- крок {step} | "
                 f"ПОМИЛКА СЕРВЕРА "
@@ -68,13 +93,16 @@ def call_model(messages, step, logger):
             )
 
             if attempt < MAX_SERVER_RETRIES:
+
                 logger.warning(
                     f"  ПОВТОРНА СПРОБА через "
                     f"{RETRY_DELAY} с"
                 )
 
                 time.sleep(RETRY_DELAY)
+
             else:
+
                 logger.error(
                     "СТОП: сервер не відповів "
                     "після повторних спроб"

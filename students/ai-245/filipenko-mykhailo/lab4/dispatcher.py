@@ -9,11 +9,18 @@ from checks import check_meaning
 from tools import TOOLS
 
 
-MODEL_ERRORS = {"name", "permission", "syntax", "schema", "meaning"}
+MODEL_ERRORS = {
+    "name",
+    "permission",
+    "syntax",
+    "schema",
+    "meaning"
+}
 
 
 @observe(name="call_tool")
 def call_tool(name, arguments):
+
     if not isinstance(name, str) or name not in TOOLS:
         return (
             "name",
@@ -32,7 +39,12 @@ def call_tool(name, arguments):
         )
 
     try:
-        data = json.loads(arguments) if isinstance(arguments, str) else arguments
+        data = (
+            json.loads(arguments)
+            if isinstance(arguments, str)
+            else arguments
+        )
+
     except (json.JSONDecodeError, TypeError, ValueError) as error:
         return (
             "syntax",
@@ -45,6 +57,7 @@ def call_tool(name, arguments):
         model_class = ARGUMENT_MODELS[name]
         validated = model_class.model_validate(data)
         data = validated.model_dump()
+
     except (ValidationError, KeyError) as error:
         return (
             "schema",
@@ -55,6 +68,7 @@ def call_tool(name, arguments):
 
     try:
         valid, message = check_meaning(name, data)
+
     except Exception as error:
         return (
             "meaning",
@@ -73,6 +87,7 @@ def call_tool(name, arguments):
     try:
         result = TOOLS[name](**data)
         return "ok", str(result)
+
     except Exception as error:
         return (
             "tool",
@@ -83,8 +98,12 @@ def call_tool(name, arguments):
 
 
 def check_response(response):
+
     if not response.choices:
-        return "response", "Модель не повернула відповіді."
+        return (
+            "response",
+            "Модель не повернула відповіді."
+        )
 
     choice = response.choices[0]
     message = choice.message
@@ -92,8 +111,21 @@ def check_response(response):
     if choice.finish_reason == "length":
         return "length", None
 
+    # Порожня відповідь не вважається успішною.
+    if not message.tool_calls and not (
+        message.content and message.content.strip()
+    ):
+        return (
+            "response",
+            "Модель повернула порожню відповідь. "
+            "Повтори спробу. Використай необхідний "
+            "інструмент або дай змістовну відповідь."
+        )
+
     if message.tool_calls:
+
         for call in message.tool_calls:
+
             if not call.function or not call.function.name:
                 return (
                     "syntax",
@@ -109,6 +141,7 @@ def check_response(response):
                 )
 
     if not message.tool_calls and message.content:
+
         content = message.content.strip()
 
         if "<tool_call>" in content or content.startswith("{"):

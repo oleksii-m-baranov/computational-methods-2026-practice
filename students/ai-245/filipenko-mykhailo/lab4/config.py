@@ -5,12 +5,12 @@ load_dotenv()
 BASE_URL = "http://localhost:11434/v1"
 API_KEY = "ollama"
 
-MODEL = "qwen25-lab4-4096"
+MODEL = "qwen25-lab4-3072"
 
 MAX_STEPS = 8
 MAX_STEPS_LONG = 25
 
-NUM_CTX = 4096
+NUM_CTX = 3072
 
 TEMPERATURE = 0
 
@@ -42,18 +42,18 @@ RUN_TAG = "ctx-control"
 
 LAB_LOGFILE_NAME = "lab4"
 
-# Режими: none, trim, trim+state
+# Режим стиснення
 COMPRESS = "none"
 
-# Поріг стискання для контексту 4096 токенів
-COMPRESS_AT = 2800
+# Поріг стиснення для контексту 3072 токени
+COMPRESS_AT = 2150
 
-# Кількість останніх повідомлень, які зберігаємо
+# Кількість останніх повідомлень
 KEEP_LAST = 6
 
 # Збереження стану задачі
 USE_STATE = False
 STATE_RESULT_CHARS = 200
 
-# Кешування запитів до моделі
+# Кешування
 USE_CACHE = False

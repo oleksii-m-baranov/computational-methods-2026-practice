@@ -1,4 +1,4 @@
-import csv
+﻿import csv
 import json
 import re
 from pathlib import Path
@@ -9,7 +9,7 @@ RESULTS = Path("results")
 LOGS = Path("logs")
 
 # Команда: python measure.py all 3 main
-RUN_TAG = "final"
+RUN_TAG = "main_corrected"
 REPEATS = 3
 
 
@@ -331,3 +331,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

@@ -1,82 +1,75 @@
 import config
-from context import trim, estimate_tokens
+from context import trim
 
 
 def attach_state(messages, task, state):
-    """Додає збережений стан до початкової задачі."""
-    if state is None or not state.records:
-        return messages
 
-    result = list(messages)
+    note = state.render()
 
-    if len(result) < 2:
-        return result
+    if note:
+        messages[1] = {
+            "role": "user",
+            "content": task + "\n\n" + note
+        }
 
-    state_text = state.render()
-
-    result[1] = {
-        "role": "user",
-        "content": (
-            f"{task}\n\n"
-            "Збережені результати попередніх "
-            "викликів інструментів:\n"
-            f"{state_text}\n\n"
-            "Використовуй ці результати для "
-            "продовження задачі. "
-            "Не повторюй уже виконані виклики "
-            "без потреби."
-        )
-    }
-
-    return result
+    return messages
 
 
-def compress_history(messages, task, used, state, logger):
-    """Скорочує історію та додає стан за потреби."""
-
-    if config.COMPRESS != "trim":
-        return messages
-
-    if used <= config.COMPRESS_AT:
-        return messages
+def compress_by_trim(
+    messages,
+    task,
+    used,
+    state,
+    logger
+):
 
     before = len(messages)
 
-    compressed = trim(
+    messages = trim(
         messages,
-        keep_last=config.KEEP_LAST
+        config.KEEP_LAST
     )
 
     if config.USE_STATE:
-        compressed = attach_state(
-            compressed,
+        messages = attach_state(
+            messages,
             task,
             state
         )
 
     logger.info(
         f"  СТИСНЕННЯ: вхід був {used} токенів, "
-        f"повідомлень {before} -> {len(compressed)}"
+        f"повідомлень {before} -> {len(messages)}"
+        + (", стан додано" if config.USE_STATE else "")
     )
 
-    if config.USE_STATE and state is not None:
+    if config.USE_STATE:
         logger.info(
-            f"  СТАН: збережено {len(state.records)} "
-            "результатів інструментів"
+            "  ПЕРШЕ ПОВІДОМЛЕННЯ КОРИСТУВАЧА ПІСЛЯ СТИСНЕННЯ:\n"
+            + messages[1]["content"]
         )
 
-        if len(compressed) > 1:
-            first_user = compressed[1].get("content", "")
+    return messages
 
-            logger.info(
-                "  ПЕРШЕ ПОВІДОМЛЕННЯ КОРИСТУВАЧА "
-                "ПІСЛЯ СТИСНЕННЯ:"
-            )
-            logger.info(first_user)
 
-            logger.info(
-                "  ОЦІНКА ТОКЕНІВ ПІСЛЯ СТИСНЕННЯ: "
-                f"{estimate_tokens(compressed)}"
-            )
+def compress_history(
+    messages,
+    task,
+    used,
+    state,
+    logger
+):
 
-    return compressed
+    if used <= config.COMPRESS_AT:
+        return messages
+
+    if config.COMPRESS == "trim":
+        return compress_by_trim(
+            messages,
+            task,
+            used,
+            state,
+            logger
+        )
+
+    return messages
