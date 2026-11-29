@@ -33,15 +33,19 @@ def call_model(messages, step, logger):
                 client,
                 **request
             )
+
+            logger.info(
+                f"  КЕШ: {'HIT' if from_cache else 'MISS'}"
+            )
+
         else:
             response = client.chat.completions.create(
                 **request
             )
+
             from_cache = False
 
-        logger.info(
-            f"  КЕШ: {'HIT' if from_cache else 'MISS'}"
-        )
+            logger.info("  КЕШ: ВИМКНЕНО")
 
         return response, from_cache
 
@@ -49,4 +53,5 @@ def call_model(messages, step, logger):
         logger.error(
             f"--- крок {step} | ПОМИЛКА СЕРВЕРА: {error}"
         )
+
         return None, False
