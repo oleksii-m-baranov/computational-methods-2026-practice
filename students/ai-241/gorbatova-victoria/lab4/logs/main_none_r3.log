@@ -1,109 +1,98 @@
-2026-11-27 14:57:47 [INFO] 
+2026-11-30 16:08:24 [INFO] 
 ============================================================
-2026-11-27 14:57:47 [INFO] ЗАДАЧА: Розрахуй загальний бюджет для шести поїздок для груп різної чисельності: 1) Кам'янець-Подільський для 4 людей; 2) Яремче для 2 людей; 3) Львів Гастрономічний для 3 людей; 4) Одеса для 5 людей; 5) Чернівці для 2 людей; 6) Синевир для 4 людей. Для кожної поїздки: (а) знайди в довіднику вартість проїзду на одну особу через transport_info; (б) порахуй бюджет поїздки для групи через calc_budget (додаткові витрати extra = 0). У кінці назви загальну суму бюджету всіх шести поїздок одним числом.
-2026-11-27 14:57:48 [INFO] 
---- крок 1 | помилок поспіль=0 | prompt_tokens=858 | completion_tokens=28
-2026-11-27 14:57:48 [INFO]   виклик   : calc_budget({"price_per_person":null,"people":null,"extra":0,"calc_budget":null})
-2026-11-27 14:57:48 [INFO]   рівень   : schema
-2026-11-27 14:57:48 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле calc_budget: Extra inputs are not permitted
+2026-11-30 16:08:24 [INFO] ЗАДАЧА: Розрахуй загальний бюджет для шести поїздок для груп різної чисельності: 1) Кам'янець-Подільський для 4 людей; 2) Яремче для 2 людей; 3) Львів Гастрономічний для 3 людей; 4) Одеса для 5 людей; 5) Чернівці для 2 людей; 6) Синевир для 4 людей. Для кожної поїздки: (а) знайди в довіднику вартість проїзду на одну особу через transport_info; (б) порахуй бюджет поїздки для групи через calc_budget (додаткові витрати extra = 0). У кінці назви загальну суму бюджету всіх шести поїздок одним числом.
+2026-11-30 16:08:28 [INFO] 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1183 | completion_tokens=180
+2026-11-30 16:08:28 [INFO]   виклик   : calc_budget({"price_per_person":null,"people":"4","extra":"0"})
+2026-11-30 16:08:28 [INFO]   рівень   : schema
+2026-11-30 16:08:28 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
 Поле price_per_person: Input should be a valid number
-Поле people: Input should be a valid integer
 Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:57:53 [INFO] 
---- крок 2 | помилок поспіль=1 | prompt_tokens=438 | completion_tokens=215
-2026-11-27 14:57:53 [INFO]   виклик   : transport_info({"from":"Кам'янець-Подільський","to":"Яремче"})
-2026-11-27 14:57:53 [INFO]   рівень   : schema
-2026-11-27 14:57:53 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле from: Extra inputs are not permitted
-Поле to: Extra inputs are not permitted
-Поле route: Field required
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:57:53 [INFO]   виклик   : transport_info({"from":"Яремче","to":"Львів Гастрономічний"})
-2026-11-27 14:57:53 [INFO]   рівень   : schema
-2026-11-27 14:57:53 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле from: Extra inputs are not permitted
-Поле to: Extra inputs are not permitted
-Поле route: Field required
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:57:53 [INFO]   виклик   : transport_info({"from":"Львів Гастрономічний","to":"Одеса"})
-2026-11-27 14:57:53 [INFO]   рівень   : schema
-2026-11-27 14:57:53 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле from: Extra inputs are not permitted
-Поле to: Extra inputs are not permitted
-Поле route: Field required
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:57:53 [INFO]   виклик   : transport_info({"from":"Одеса","to":"Чернівці"})
-2026-11-27 14:57:53 [INFO]   рівень   : schema
-2026-11-27 14:57:53 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле from: Extra inputs are not permitted
-Поле to: Extra inputs are not permitted
-Поле route: Field required
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:57:53 [INFO]   виклик   : transport_info({"from":"Чернівці","to":"Синевир"})
-2026-11-27 14:57:53 [INFO]   рівень   : schema
-2026-11-27 14:57:53 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле from: Extra inputs are not permitted
-Поле to: Extra inputs are not permitted
-Поле route: Field required
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:57:53 [INFO]   виклик   : transport_info({"from":"Синевир","to":"Кам'янець-Подільський"})
-2026-11-27 14:57:53 [INFO]   рівень   : schema
-2026-11-27 14:57:53 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле from: Extra inputs are not permitted
-Поле to: Extra inputs are not permitted
-Поле route: Field required
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:57:53 [INFO]   виклик   : calc_budget({"calc_budget":null,"extra":0,"people":null,"price_per_person":null})
-2026-11-27 14:57:53 [INFO]   рівень   : schema
-2026-11-27 14:57:53 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле calc_budget: Extra inputs are not permitted
+2026-11-30 16:08:28 [INFO]   виклик   : calc_budget({"people":"2","extra":"0","price_per_person":null})
+2026-11-30 16:08:28 [INFO]   рівень   : schema
+2026-11-30 16:08:28 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
 Поле price_per_person: Input should be a valid number
-Поле people: Input should be a valid integer
 Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO] 
---- крок 3 | помилок поспіль=2 | prompt_tokens=1082 | completion_tokens=281
-2026-11-27 14:58:01 [INFO]   виклик   : transport_info({"route":"Кам'янець-Подільський - Яремче","price_per_person":1000,"people":2})
-2026-11-27 14:58:01 [INFO]   рівень   : schema
-2026-11-27 14:58:01 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле price_per_person: Extra inputs are not permitted
-Поле people: Extra inputs are not permitted
+2026-11-30 16:08:28 [INFO]   виклик   : calc_budget({"price_per_person":null,"people":"3","extra":"0"})
+2026-11-30 16:08:28 [INFO]   рівень   : schema
+2026-11-30 16:08:28 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
+Поле price_per_person: Input should be a valid number
 Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO]   виклик   : transport_info({"route":"Яремче - Львів Гастрономічний","price_per_person":800,"people":3})
-2026-11-27 14:58:01 [INFO]   рівень   : schema
-2026-11-27 14:58:01 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле price_per_person: Extra inputs are not permitted
-Поле people: Extra inputs are not permitted
+2026-11-30 16:08:28 [INFO]   виклик   : calc_budget({"extra":"0","price_per_person":null,"people":"5"})
+2026-11-30 16:08:28 [INFO]   рівень   : schema
+2026-11-30 16:08:28 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
+Поле price_per_person: Input should be a valid number
 Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO]   виклик   : transport_info({"route":"Львів Гастрономічний - Одеса","price_per_person":1200,"people":5})
-2026-11-27 14:58:01 [INFO]   рівень   : schema
-2026-11-27 14:58:01 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле price_per_person: Extra inputs are not permitted
-Поле people: Extra inputs are not permitted
+2026-11-30 16:08:28 [INFO]   виклик   : calc_budget({"price_per_person":null,"people":"2","extra":"0"})
+2026-11-30 16:08:28 [INFO]   рівень   : schema
+2026-11-30 16:08:28 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
+Поле price_per_person: Input should be a valid number
 Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO]   виклик   : transport_info({"route":"Одеса - Чернівці","price_per_person":900,"people":2})
-2026-11-27 14:58:01 [INFO]   рівень   : schema
-2026-11-27 14:58:01 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле price_per_person: Extra inputs are not permitted
-Поле people: Extra inputs are not permitted
+2026-11-30 16:08:28 [INFO]   виклик   : calc_budget({"price_per_person":null,"people":"4","extra":"0"})
+2026-11-30 16:08:28 [INFO]   рівень   : schema
+2026-11-30 16:08:28 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
+Поле price_per_person: Input should be a valid number
 Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO]   виклик   : transport_info({"route":"Чернівці - Синевир","price_per_person":700,"people":4})
-2026-11-27 14:58:01 [INFO]   рівень   : schema
-2026-11-27 14:58:01 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле price_per_person: Extra inputs are not permitted
-Поле people: Extra inputs are not permitted
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO]   виклик   : transport_info({"route":"Синевир - Кам'янець-Подільський","price_per_person":600,"people":4})
-2026-11-27 14:58:01 [INFO]   рівень   : schema
-2026-11-27 14:58:01 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле price_per_person: Extra inputs are not permitted
-Поле people: Extra inputs are not permitted
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO]   виклик   : calc_budget({"calc_budget":0,"extra":0,"people":0,"price_per_person":0})
-2026-11-27 14:58:01 [INFO]   рівень   : schema
-2026-11-27 14:58:01 [INFO]   результат: Помилка: аргументи не пройшли перевірку.
-Поле calc_budget: Extra inputs are not permitted
-Поле price_per_person: Input should be greater than 0
-Поле people: Input should be greater than 0
-Виправ аргументи і виклич інструмент ще раз.
-2026-11-27 14:58:01 [INFO] СТОП: модель не змогла сформувати правильний виклик
+2026-11-30 16:08:29 [INFO] 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=857 | completion_tokens=25
+2026-11-30 16:08:29 [INFO]   виклик   : transport_info({"route":"Кам'янець-Подільський"})
+2026-11-30 16:08:29 [INFO]   рівень   : ok
+2026-11-30 16:08:29 [INFO]   результат: Вартість проїзду: 420 грн, у дорозі: 6 год, рейсів на день: 3
+2026-11-30 16:08:30 [INFO] 
+--- крок 3 | помилок поспіль=0 | prompt_tokens=919 | completion_tokens=26
+2026-11-30 16:08:30 [INFO]   виклик   : calc_budget({"extra":"0","people":"4","price_per_person":420})
+2026-11-30 16:08:30 [INFO]   рівень   : ok
+2026-11-30 16:08:30 [INFO]   результат: Загальний бюджет поїздки: 1680.0 грн
+2026-11-30 16:08:30 [INFO] 
+--- крок 4 | помилок поспіль=0 | prompt_tokens=970 | completion_tokens=18
+2026-11-30 16:08:30 [INFO]   виклик   : transport_info({"route":"Яремче"})
+2026-11-30 16:08:30 [INFO]   рівень   : ok
+2026-11-30 16:08:30 [INFO]   результат: Вартість проїзду: 650 грн, у дорозі: 9 год, рейсів на день: 2
+2026-11-30 16:08:31 [INFO] 
+--- крок 5 | помилок поспіль=0 | prompt_tokens=1026 | completion_tokens=26
+2026-11-30 16:08:31 [INFO]   виклик   : calc_budget({"extra":"0","people":"2","price_per_person":650})
+2026-11-30 16:08:31 [INFO]   рівень   : ok
+2026-11-30 16:08:31 [INFO]   результат: Загальний бюджет поїздки: 1300.0 грн
+2026-11-30 16:08:32 [INFO] 
+--- крок 6 | помилок поспіль=0 | prompt_tokens=1077 | completion_tokens=23
+2026-11-30 16:08:32 [INFO]   виклик   : transport_info({"route":"Львів Гастрономічний"})
+2026-11-30 16:08:32 [INFO]   рівень   : ok
+2026-11-30 16:08:32 [INFO]   результат: Вартість проїзду: 550 грн, у дорозі: 7 год, рейсів на день: 5
+2026-11-30 16:08:33 [INFO] 
+--- крок 7 | помилок поспіль=0 | prompt_tokens=1138 | completion_tokens=26
+2026-11-30 16:08:33 [INFO]   виклик   : calc_budget({"extra":"0","people":"3","price_per_person":550})
+2026-11-30 16:08:33 [INFO]   рівень   : ok
+2026-11-30 16:08:33 [INFO]   результат: Загальний бюджет поїздки: 1650.0 грн
+2026-11-30 16:08:33 [INFO] 
+--- крок 8 | помилок поспіль=0 | prompt_tokens=1189 | completion_tokens=17
+2026-11-30 16:08:33 [INFO]   виклик   : transport_info({"route":"Одеса"})
+2026-11-30 16:08:33 [INFO]   рівень   : ok
+2026-11-30 16:08:33 [INFO]   результат: Вартість проїзду: 300 грн, у дорозі: 3 год, рейсів на день: 6
+2026-11-30 16:08:34 [INFO] 
+--- крок 9 | помилок поспіль=0 | prompt_tokens=1244 | completion_tokens=26
+2026-11-30 16:08:34 [INFO]   виклик   : calc_budget({"extra":"0","people":"5","price_per_person":300})
+2026-11-30 16:08:34 [INFO]   рівень   : ok
+2026-11-30 16:08:34 [INFO]   результат: Загальний бюджет поїздки: 1500.0 грн
+2026-11-30 16:08:35 [INFO] 
+--- крок 10 | помилок поспіль=0 | prompt_tokens=1295 | completion_tokens=18
+2026-11-30 16:08:35 [INFO]   виклик   : transport_info({"route":"Чернівці"})
+2026-11-30 16:08:35 [INFO]   рівень   : ok
+2026-11-30 16:08:35 [INFO]   результат: Вартість проїзду: 480 грн, у дорозі: 8 год, рейсів на день: 3
+2026-11-30 16:08:36 [INFO] 
+--- крок 11 | помилок поспіль=0 | prompt_tokens=1351 | completion_tokens=26
+2026-11-30 16:08:36 [INFO]   виклик   : calc_budget({"extra":"0","people":"2","price_per_person":480})
+2026-11-30 16:08:36 [INFO]   рівень   : ok
+2026-11-30 16:08:36 [INFO]   результат: Загальний бюджет поїздки: 960.0 грн
+2026-11-30 16:08:36 [INFO] 
+--- крок 12 | помилок поспіль=0 | prompt_tokens=1401 | completion_tokens=19
+2026-11-30 16:08:36 [INFO]   виклик   : transport_info({"route":"Синевир"})
+2026-11-30 16:08:36 [INFO]   рівень   : ok
+2026-11-30 16:08:36 [INFO]   результат: Вартість проїзду: 700 грн, у дорозі: 11 год, рейсів на день: 1
+2026-11-30 16:08:37 [INFO] 
+--- крок 13 | помилок поспіль=0 | prompt_tokens=1458 | completion_tokens=26
+2026-11-30 16:08:37 [INFO]   виклик   : calc_budget({"extra":"0","people":"4","price_per_person":700})
+2026-11-30 16:08:37 [INFO]   рівень   : ok
+2026-11-30 16:08:37 [INFO]   результат: Загальний бюджет поїздки: 2800.0 грн
+2026-11-30 16:08:38 [INFO] 
+--- крок 14 | помилок поспіль=0 | prompt_tokens=1509 | completion_tokens=42
+2026-11-30 16:08:38 [INFO] ВІДПОВІДЬ: Загальний бюджет для шести поїздок: 1680 + 1300 + 1650 + 1500 + 960 + 2800 = 9900.0 грн
