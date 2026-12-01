@@ -4,3 +4,4 @@ pydantic>=2,<3
 python-dotenv>=1,<2
 numpy>=1.24
 faiss-cpu>=1.8
+chromadb>=1.0
