@@ -1,0 +1,10 @@
+{
+  "answer": "I can help you add ingredients for the recipe, but I need to know what specific items are required. Could you provide me with a list of ingredients needed for making Plov?",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 1,
+  "prompt_tokens": 748,
+  "completion_tokens": 37,
+  "seconds": 3.1
+}

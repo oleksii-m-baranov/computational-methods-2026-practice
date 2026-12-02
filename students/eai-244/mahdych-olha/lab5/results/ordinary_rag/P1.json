@@ -1,0 +1,16 @@
+{
+  "answer": "Немає доступних даних про рецепт стейка з тунця. Спробуйте ввести інший рецепт.",
+  "trace": [
+    {
+      "query": "рецепт стейка з тунця",
+      "top_score": 0.39081382751464844,
+      "results": []
+    }
+  ],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 2,
+  "prompt_tokens": 2075,
+  "completion_tokens": 63,
+  "seconds": 11.0
+}

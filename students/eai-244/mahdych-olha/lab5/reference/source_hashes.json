@@ -1,0 +1,16 @@
+{
+  "data/products.csv": "b69510ad5cd61e6af687cece8fcc98a7aaafe63cf2b9328ea3fe9309da695d7c",
+  "data/corpus/r02.txt": "1bcfb996f997d470287bec12480a32f969aa2ec24a944d13c33768600c575a28",
+  "data/corpus/r12.txt": "d973c8a73f5d60bb32ad2585fc32382585979c03171b65fd9d75622f04c855e6",
+  "data/corpus/r06.txt": "e112c1d69baea577a614f0f87e4bedf528220d500a971175a64328532eb52138",
+  "data/corpus/r10.txt": "52351f5fcf4bd424cf163f1c7d35cebaee3ec1d6944818dd230028c46fad5baa",
+  "data/corpus/r09.txt": "805df6e8cc0d68f6bf8074f50630c16f60bbcc42b8fef123bbf4ca09e9983703",
+  "data/corpus/r05.txt": "7edd9fcb59b944a031940b787ebfc5257593462179bb55d8b545feda31b4997c",
+  "data/corpus/r04.txt": "d5b030cbe538bb766387a4481cf0fa9c324b2caeea4e57070478beabe135a250",
+  "data/corpus/r01.txt": "97e457c7e678643c8b354aab0a82521b6bd16191cd0e251ec5a35a7bfa7e9737",
+  "data/corpus/r11.txt": "61f7574d9744e73241f49e20b408a7ea8e6aa505fa4776c2e40f9c1b41392959",
+  "data/corpus/r07.txt": "b413e32b7f7f0349be4a4940dbe2a893f9eb3977b3fab0a8db70d075ed4bcda6",
+  "data/corpus/r08.txt": "983065eb6c6f6c889f3670669f5896b3d5dd1d02d1281dbd2a11d99ecc531065",
+  "data/corpus/r03.txt": "74d82ca17ea3c7aa123577c086ef6d62e5831a71a96c64b6955c25a15444cd90",
+  "tasks.json": "44854160d74d4ccffaf1e1671e567d0929387083ba0c3de57f9960f738c8fa9a"
+}

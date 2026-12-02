@@ -1,0 +1,10 @@
+{
+  "answer": "Для 10 порцій плова потрібно 750 г рису.",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 2,
+  "prompt_tokens": 1635,
+  "completion_tokens": 65,
+  "seconds": 8.3
+}

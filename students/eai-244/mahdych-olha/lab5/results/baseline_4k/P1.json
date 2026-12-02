@@ -1,0 +1,10 @@
+{
+  "answer": "Не знайшли рецепту стейка з тунця. Будь ласка, спробуйте ввести інші слова або переконнесь, що ви правильно ввели назву продукту.",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 2,
+  "prompt_tokens": 1597,
+  "completion_tokens": 83,
+  "seconds": 8.4
+}

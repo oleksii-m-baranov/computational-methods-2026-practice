@@ -1,0 +1,10 @@
+{
+  "answer": "Не вигадано інструменту для отримання цього даних.",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 1,
+  "prompt_tokens": 728,
+  "completion_tokens": 24,
+  "seconds": 3.6
+}
