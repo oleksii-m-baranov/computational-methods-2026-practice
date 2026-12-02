@@ -1,58 +1,31 @@
-
 """Розбиття текстових документів на чанки для RAG."""
 
 from pathlib import Path
 import re
 
 
-def load_documents(doc_dirs):
-    """Завантажує всі TXT-документи із заданих папок."""
-    documents = []
+def split_fixed(text, size, overlap=0):
+    """Розбиває текст на чанки фіксованого розміру."""
 
-    for directory in doc_dirs:
-        folder = Path(directory)
-
-        if not folder.exists():
-            continue
-
-        for path in sorted(folder.rglob("*.txt")):
-            text = path.read_text(encoding="utf-8-sig")
-
-            if text.strip():
-                documents.append({
-                    "source": str(path),
-                    "title": path.stem,
-                    "text": text.strip(),
-                })
-
-    return documents
-
-
-def split_fixed(text, size=800, overlap=0):
-    """Розбиває текст на фрагменти фіксованого розміру."""
     if size <= 0 or overlap < 0 or overlap >= size:
-        raise ValueError("Некоректний розмір чанка або overlap")
+        raise ValueError("Некоректний size або overlap")
 
-    chunks = []
     step = size - overlap
 
-    for start in range(0, len(text), step):
-        chunk = text[start:start + size].strip()
-        if chunk:
-            chunks.append(chunk)
-
-        if start + size >= len(text):
-            break
-
-    return chunks
+    return [
+        text[i:i + size]
+        for i in range(0, len(text), step)
+        if text[i:i + size].strip()
+    ]
 
 
-def split_paragraphs(text, size=800):
-    """Об'єднує абзаци, не перевищуючи заданий розмір."""
+def split_paragraphs(text, size):
+    """Розбиває текст за абзацами та об'єднує їх."""
+
     if size <= 0:
         raise ValueError("Розмір чанка має бути додатним")
 
-    paragraphs = [
+    parts = [
         p.strip()
         for p in re.split(r"\n\s*\n", text)
         if p.strip()
@@ -61,31 +34,45 @@ def split_paragraphs(text, size=800):
     chunks = []
     current = ""
 
-    for paragraph in paragraphs:
-        if len(paragraph) > size:
-            if current:
-                chunks.append(current)
-                current = ""
-
-            chunks.extend(split_fixed(paragraph, size, 0))
-            continue
-
-        candidate = (
-            current + "\n\n" + paragraph
-            if current else paragraph
-        )
-
-        if len(candidate) <= size:
-            current = candidate
+    for part in parts:
+        if current and len(current) + 2 + len(part) > size:
+            chunks.append(current)
+            current = part
         else:
-            if current:
-                chunks.append(current)
-            current = paragraph
+            current = (
+                current + "\n\n" + part
+                if current else part
+            )
 
     if current:
         chunks.append(current)
 
     return chunks
+
+
+def load_documents(doc_dirs):
+    """Завантажує TXT-документи із заданих каталогів."""
+
+    documents = []
+
+    for directory in doc_dirs:
+        for path in sorted(Path(directory).glob("*.txt")):
+            text = path.read_text(
+                encoding="utf-8-sig"
+            ).strip()
+
+            if not text:
+                continue
+
+            title = text.split("\n", 1)[0].strip()
+
+            documents.append({
+                "source": path.name,
+                "title": title,
+                "text": text,
+            })
+
+    return documents
 
 
 def make_chunks(
@@ -96,27 +83,35 @@ def make_chunks(
     with_title=False,
 ):
     """Створює чанки з метаданими джерела."""
-    result = []
+
+    chunks = []
 
     for document in documents:
         if method == "fixed":
-            parts = split_fixed(document["text"], size, overlap)
+            parts = split_fixed(
+                document["text"], size, overlap
+            )
+
         elif method == "paragraphs":
-            parts = split_paragraphs(document["text"], size)
+            parts = split_paragraphs(
+                document["text"], size
+            )
+
         else:
-            raise ValueError(f"Невідомий метод: {method}")
+            raise ValueError(
+                f"Невідомий метод: {method}"
+            )
 
         for number, part in enumerate(parts):
-            text = part
+            if with_title and not part.startswith(
+                document["title"]
+            ):
+                part = document["title"] + "\n" + part
 
-            if with_title:
-                text = document["title"] + "\n" + part
-
-            result.append({
-                "id": f"{document['title']}_{number:03d}",
+            chunks.append({
                 "source": document["source"],
-                "title": document["title"],
-                "text": text,
+                "chunk": number,
+                "text": part,
             })
 
-    return result
+    return chunks

@@ -1,43 +1,110 @@
+"""Ембединги через Ollama з постійним кешем на диску."""
 
-"""Створення ембедингів тексту через Ollama."""
+import hashlib
+import json
+import os
 
-import numpy as np
 from openai import OpenAI
 
 import config
 
 
-def get_client():
-    return OpenAI(
-        base_url=config.BASE_URL,
-        api_key=config.API_KEY,
-    )
+client = OpenAI(
+    base_url=config.BASE_URL,
+    api_key=config.API_KEY,
+)
+
+CACHE_PATH = os.path.join(
+    config.INDEX_DIR,
+    "embeddings_cache.json",
+)
+
+_cache = None
 
 
-def embed_texts(texts, model=None):
-    """Перетворює список текстів на нормалізовані вектори."""
-    if not texts:
-        return np.empty((0, 0), dtype=np.float32)
+def _load_cache():
+    """Завантажує кеш ембедингів із диска."""
 
-    client = get_client()
-    model = model or config.EMBED_MODEL
-    vectors = []
+    global _cache
 
-    for text in texts:
+    if _cache is None:
+        _cache = {}
+
+        if os.path.exists(CACHE_PATH):
+            with open(
+                CACHE_PATH,
+                encoding="utf-8",
+            ) as f:
+                _cache = json.load(f)
+
+    return _cache
+
+
+def _key(text):
+    """Формує унікальний ключ для моделі та тексту."""
+
+    value = config.EMBED_MODEL + "\n" + text
+
+    return hashlib.sha256(
+        value.encode("utf-8")
+    ).hexdigest()
+
+
+def embed(texts, batch=16):
+    """Повертає ембединги текстів із використанням кешу."""
+
+    if batch <= 0:
+        raise ValueError("batch має бути додатним")
+
+    texts = list(texts)
+    cache = _load_cache()
+
+    # Унікальні тексти, яких ще немає в кеші
+    missing = [
+        text
+        for text in dict.fromkeys(texts)
+        if _key(text) not in cache
+    ]
+
+    # Обчислення ембедингів пакетами по 16 текстів
+    for start in range(0, len(missing), batch):
+        part = missing[start:start + batch]
+
         response = client.embeddings.create(
-            model=model,
-            input=text,
+            model=config.EMBED_MODEL,
+            input=part,
         )
-        vectors.append(response.data[0].embedding)
 
-    array = np.asarray(vectors, dtype=np.float32)
+        items = sorted(
+            response.data,
+            key=lambda item: item.index,
+        )
 
-    norms = np.linalg.norm(array, axis=1, keepdims=True)
-    norms = np.maximum(norms, 1e-12)
+        if len(items) != len(part):
+            raise RuntimeError(
+                "Кількість ембедингів не відповідає "
+                "кількості текстів"
+            )
 
-    return array / norms
+        for text, item in zip(part, items):
+            cache[_key(text)] = item.embedding
 
+    # Збереження кешу на диску
+    if missing:
+        os.makedirs(
+            config.INDEX_DIR,
+            exist_ok=True,
+        )
 
-def embed_query(query, model=None):
-    """Створює вектор одного пошукового запиту."""
-    return embed_texts([query], model=model)[0]
+        with open(
+            CACHE_PATH,
+            "w",
+            encoding="utf-8",
+        ) as f:
+            json.dump(cache, f)
+
+    # Повернення векторів у початковому порядку
+    return [
+        cache[_key(text)]
+        for text in texts
+    ]

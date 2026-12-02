@@ -1,11 +1,14 @@
+"""Виклик LLM із підтримкою кешування та динамічних схем."""
 
-"""Виклик LLM із підтримкою кешування."""
+from dotenv import load_dotenv
+
+load_dotenv()
 
 from langfuse.openai import OpenAI
 
 import config
 from cache import ModelCache
-from schemas import SCHEMAS
+from schemas import build_schemas
 
 
 client = OpenAI(
@@ -20,13 +23,16 @@ model_cache = ModelCache()
 def call_model(messages):
     """Викликає модель або повертає кешовану відповідь."""
 
+    # Актуальні схеми для поточного опису A/B/C.
+    schemas = build_schemas()
+
     cache_key = None
 
     if config.USE_CACHE:
         cache_key = model_cache.make_key(
             model=config.MODEL,
             messages=messages,
-            tools=SCHEMAS,
+            tools=schemas,
             temperature=config.TEMPERATURE,
         )
 
@@ -45,7 +51,7 @@ def call_model(messages):
         response = client.chat.completions.create(
             model=config.MODEL,
             messages=messages,
-            tools=SCHEMAS,
+            tools=schemas,
             temperature=config.TEMPERATURE,
         )
 

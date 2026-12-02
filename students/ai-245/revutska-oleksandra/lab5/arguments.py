@@ -1,4 +1,3 @@
-
 """Pydantic-моделі аргументів інструментів бібліотечного агента."""
 
 from typing import Literal
@@ -57,8 +56,8 @@ class SearchDocsArgs(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     query: str = Field(
-        min_length=1,
-        max_length=500,
+        min_length=3,
+        max_length=300,
         description=(
             "Запитання українською мовою для семантичного "
             "пошуку інформації в документах бібліотеки"

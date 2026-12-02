@@ -1,12 +1,11 @@
-
-
 """Інструменти бібліотечного агента з підтримкою RAG."""
 
 import csv
 import os
 import re
 
-from rag import search_docs as rag_search_docs
+import config
+import rag
 
 
 def search_books(query: str) -> str:
@@ -38,7 +37,8 @@ def search_books(query: str) -> str:
         text_lower = text.lower()
 
         matches = sum(
-            1 for word in query_words if word in text_lower
+            1 for word in query_words
+            if word in text_lower
         )
 
         if matches > 0:
@@ -105,23 +105,34 @@ def issue_book(title: str) -> str:
 
 
 def search_docs(query: str) -> str:
-    """Семантичний пошук у документах бібліотеки через RAG."""
-    results = rag_search_docs(query)
+    """Векторний пошук по документах: повертає фрагменти разом з назвами файлів."""
 
-    if not results:
-        return "У документах не знайдено релевантної інформації."
+    candidates = rag.get_index().search(
+        query,
+        config.TOP_K,
+    )
 
-    parts = []
+    found = [
+        r for r in candidates
+        if r["score"] >= config.MIN_SCORE
+    ]
 
-    for result in results:
-        parts.append(
-            f"Джерело: {result['source']}\n"
-            f"Фрагмент: {result['id']}\n"
-            f"Релевантність: {result['score']:.3f}\n"
-            f"Текст: {result['text']}"
-        )
+    rag.TRACE.append({
+        "query": query,
+        "top_score": (
+            candidates[0]["score"]
+            if candidates else None
+        ),
+        "results": found,
+    })
 
-    return "\n\n---\n\n".join(parts)
+    if not found:
+        return "У документах нічого схожого не знайдено."
+
+    return "\n\n".join(
+        f"[{n}] Джерело: {r['source']}\n{r['text']}"
+        for n, r in enumerate(found, 1)
+    )
 
 
 TOOLS = {
@@ -131,4 +142,3 @@ TOOLS = {
     "issue_book": issue_book,
     "search_docs": search_docs,
 }
-

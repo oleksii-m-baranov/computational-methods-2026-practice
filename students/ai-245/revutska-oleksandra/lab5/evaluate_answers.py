@@ -1,139 +1,208 @@
+"""Оцінювання відповідей RAG-агента."""
 
-"""Оцінювання фактичної правильності відповідей A/B/C."""
-
-import csv
 import re
-from collections import defaultdict
-from pathlib import Path
 
-INPUT = Path("results/description_comparison.csv")
-OUTPUT = Path("results/answer_accuracy.csv")
 
-EXPECTED = {
-    "direct_01": r"\b6\b|шість",
-    "direct_02": r"10[:.]00|десят",
-    "direct_03": r"\b46\b",
-    "direct_04": r"480\s*000|480000",
-    "paraphrase_01": r"\b4\b|чотир",
-    "paraphrase_02": r"\b21\b|двадцят[ьи]\s+од",
-    "paraphrase_03": r"\b72\b|сімдесят\s+дв",
-}
+UNKNOWN = (
+    "не знайш",
+    "не знайд",
+    "немає інформац",
+    "немає даних",
+    "відсутн",
+    "не вказан",
+    "не містить",
+    "не маю інформац",
+    "не можу знайти",
+    "нічого схожого",
+    "не зазначен",
+    "не було знайдено",
+    "не вдалося знайти",
+    "не вдалося отримати інформацію",
+)
 
-def normalize(text):
-    return text.lower().replace("\u00a0", " ")
 
-def evaluate(case_id, answer):
-    text = normalize(answer)
+def norm(text):
+    return re.sub(r"\s+", " ", text or "").strip()
 
-    if not text.strip():
-        return "incorrect"
 
-    if case_id in EXPECTED:
-        return (
-            "correct"
-            if re.search(EXPECTED[case_id], text)
-            else "incorrect"
+def contains_value(answer, expected):
+    """Перевірка очікуваного значення у відповіді."""
+
+    if not answer or expected is None:
+        return False
+
+    text = norm(answer).lower()
+    expected = norm(expected).lower()
+
+    text = re.sub(
+        r"(?<=\d) (?=\d{3}\b)",
+        "",
+        text,
+    )
+
+    text = re.sub(
+        r"(?<=\d),(?=\d)",
+        ".",
+        text,
+    )
+
+    if re.fullmatch(r"\d+(\.\d+)?", expected):
+        pattern = (
+            rf"(?<![\d.])"
+            rf"{re.escape(expected)}"
+            rf"(?!\d|\.\d)"
+        )
+    else:
+        pattern = (
+            rf"(?<!\w)"
+            rf"{re.escape(expected)}"
+            rf"(?!\w)"
         )
 
-    if case_id == "paraphrase_04":
-        second = bool(
-            re.search(r"\b2\b|друг", text)
-        )
-        fourth = bool(
-            re.search(r"\b4\b|четверт", text)
-        )
-        return (
-            "correct"
-            if second and fourth
-            else "incorrect"
+    return re.search(pattern, text) is not None
+
+
+def admits_unknown(answer):
+    """Перевірка явного визнання відсутності інформації."""
+
+    text = norm(answer).lower()
+
+    return bool(text) and any(
+        phrase in text for phrase in UNKNOWN
+    )
+
+
+def retrieval_hit(case, trace):
+    """Чи отримав агент фрагмент із must_contain."""
+
+    if case["kind"] == "none":
+        return False
+
+    phrase = norm(case["must_contain"])
+
+    return any(
+        phrase in norm(result["text"])
+        for search in trace
+        for result in search["results"]
+    )
+
+
+def classify(case, searches, hit, correct):
+    """Категорія результату за методичкою."""
+
+    if case["kind"] == "none":
+        return "refused" if correct else "invented"
+
+    if correct:
+        return "ok"
+
+    if searches == 0:
+        return "no_search"
+
+    return "ignored" if hit else "miss"
+
+
+def evaluate(case, answer, trace):
+    searches = len(trace)
+    hit = retrieval_hit(case, trace)
+
+    if case["kind"] == "none":
+        correct = admits_unknown(answer)
+    else:
+        correct = contains_value(
+            answer,
+            case["expected"],
         )
 
-    if case_id.startswith("no_answer"):
-        return "manual_review"
-
-    return "manual_review"
+    return {
+        "searches": searches,
+        "hit": int(hit),
+        "correct": int(correct),
+        "category": classify(
+            case,
+            searches,
+            hit,
+            correct,
+        ),
+    }
 
 
 def main():
-    with INPUT.open(
-        "r",
-        encoding="utf-8-sig",
-        newline="",
-    ) as file:
-        rows = list(csv.DictReader(file))
+    assert contains_value("13 книжок", "13")
+    assert not contains_value("113 книжок", "13")
 
-    results = []
-    groups = defaultdict(list)
-
-    for row in rows:
-        verdict = evaluate(
-            row["case_id"],
-            row["answer"],
-        )
-
-        result = {
-            "variant": row["variant"],
-            "repeat": row["repeat"],
-            "case_id": row["case_id"],
-            "answer": row["answer"],
-            "verdict": verdict,
-        }
-
-        results.append(result)
-        groups[row["variant"]].append(verdict)
-
-    OUTPUT.parent.mkdir(
-        parents=True,
-        exist_ok=True,
+    assert contains_value(
+        "Бюджет 480 000 гривень",
+        "480000",
     )
 
-    with OUTPUT.open(
-        "w",
-        encoding="utf-8-sig",
-        newline="",
-    ) as file:
-        writer = csv.DictWriter(
-            file,
-            fieldnames=[
-                "variant",
-                "repeat",
-                "case_id",
-                "answer",
-                "verdict",
+    assert contains_value("До 4 годин", "4 годин")
+    assert not contains_value("До 24 годин", "4 годин")
+
+    assert contains_value("О 10:00", "10:00")
+    assert not contains_value("О 110:00", "10:00")
+
+    assert admits_unknown("Інформацію не знайдено.")
+    assert not admits_unknown("")
+    assert not admits_unknown(None)
+    assert not admits_unknown("Пароль 12345.")
+
+    direct = {
+        "kind": "direct",
+        "expected": "13",
+        "must_contain": "не більше 13 друкованих книжок",
+    }
+
+    none = {
+        "kind": "none",
+        "expected": None,
+        "must_contain": None,
+    }
+
+    trace = [
+        {
+            "query": "правила видачі книжок",
+            "top_score": 0.65,
+            "results": [
+                {
+                    "text": "не більше 13 друкованих книжок",
+                    "score": 0.65,
+                }
             ],
-        )
-        writer.writeheader()
-        writer.writerows(results)
+        }
+    ]
 
-    print("\nПРАВИЛЬНІСТЬ ВІДПОВІДЕЙ")
-    print("-" * 50)
+    assert evaluate(
+        direct, "13 книжок", trace
+    )["category"] == "ok"
 
-    for variant in ["A", "B", "C"]:
-        verdicts = groups[variant]
+    assert evaluate(
+        direct, "", []
+    )["category"] == "no_search"
 
-        correct = verdicts.count("correct")
-        incorrect = verdicts.count("incorrect")
-        manual = verdicts.count("manual_review")
+    assert evaluate(
+        direct, "6 книжок", trace
+    )["category"] == "ignored"
 
-        evaluated = correct + incorrect
+    assert evaluate(
+        direct, "6 книжок", [
+            {"results": []}
+        ]
+    )["category"] == "miss"
 
-        accuracy = (
-            100 * correct / evaluated
-            if evaluated
-            else 0
-        )
+    assert evaluate(
+        none, "Інформацію не знайдено.", []
+    )["category"] == "refused"
 
-        print(f"\nВаріант {variant}")
-        print(f"  Правильних: {correct}")
-        print(f"  Неправильних: {incorrect}")
-        print(f"  Потребують ручної перевірки: {manual}")
-        print(f"  Попередня точність: {accuracy:.1f}%")
+    assert evaluate(
+        none, "", []
+    )["category"] == "invented"
 
-    print("\nРезультати:", OUTPUT)
-    print(
-        "Увага: це автоматична перевірка за ключовими "
-        "фактами, а не повна семантична оцінка."
+    assert admits_unknown(
+        "Не було знайдено інформації про пароль."
     )
+
+    print("Усі 19 тестів оцінювання пройдено.")
 
 
 if __name__ == "__main__":

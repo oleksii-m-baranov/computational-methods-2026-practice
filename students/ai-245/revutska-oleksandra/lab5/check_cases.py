@@ -1,92 +1,123 @@
+"""Перевірка контрольних запитань і обсягу RAG-корпусу."""
 
-"""Автоматична перевірка RAG-пошуку для лабораторної №5."""
-
-import csv
+import collections
 import json
-import os
+import re
+import sys
 
-from rag import search_docs
+import chunking
+import config
+
+
+def norm(text):
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def main():
-    with open("rag_cases.json", "r", encoding="utf-8") as file:
-        cases = json.load(file)
+    with open("rag_cases.json", encoding="utf-8") as f:
+        cases = json.load(f)
 
-    os.makedirs("results", exist_ok=True)
+    docs = chunking.load_documents(config.DOC_DIRS)
+    whole = " ".join(norm(d["text"]) for d in docs)
 
-    rows = []
-    correct = 0
+    problems = []
 
+    # Перевірка кількості запитань
+    if len(cases) != 10:
+        problems.append("Має бути рівно 10 запитань")
+
+    # Перевірка унікальності ID
+    ids = [c["id"] for c in cases]
+
+    if len(ids) != len(set(ids)):
+        problems.append("Повторюються ID запитань")
+
+    # Перевірка розподілу за типами
+    kinds = collections.Counter(c["kind"] for c in cases)
+
+    for kind, need in [
+        ("direct", 4),
+        ("paraphrase", 4),
+        ("none", 2),
+    ]:
+        if kinds[kind] != need:
+            problems.append(
+                f"Питань виду {kind}: "
+                f"{kinds[kind]}, а треба {need}"
+            )
+
+    # Перевірка контрольних запитань
     for case in cases:
-        question = case["question"]
-        expected_source = case.get("source")
-        expected_answer = case.get("expected")
+        case_id = case["id"]
+        phrase = case["must_contain"]
+        expected = case["expected"]
 
-        results = search_docs(question)
+        if case["kind"] == "none":
+            if phrase is not None or expected is not None:
+                problems.append(
+                    f"{case_id}: must_contain і expected "
+                    "мають бути null"
+                )
+            continue
 
-        top_source = (
-            os.path.basename(results[0]["source"])
-            if results
-            else ""
+        if not phrase or not expected:
+            problems.append(
+                f"{case_id}: відсутній must_contain або expected"
+            )
+            continue
+
+        # Фраза повинна містити від 3 до 6 слів
+        words = len(phrase.split())
+
+        if not 3 <= words <= 6:
+            problems.append(
+                f"{case_id}: must_contain містить "
+                f"{words} слів, а треба від 3 до 6"
+            )
+
+        # Фраза повинна зустрічатися рівно один раз
+        found = whole.count(norm(phrase))
+
+        if found != 1:
+            problems.append(
+                f"{case_id}: фраза '{phrase}' "
+                f"зустрічається {found} раз(ів), "
+                "а треба рівно 1"
+            )
+
+        # Відповідь повинна міститися в еталонній фразі
+        if expected not in phrase:
+            problems.append(
+                f"{case_id}: expected '{expected}' "
+                "не міститься у must_contain"
+            )
+
+    # Перевірка обсягу корпусу
+    total_chars = sum(len(d["text"]) for d in docs)
+    tokens = total_chars / 2.5
+
+    print(f"Документів: {len(docs)}")
+    print(f"Символів: {total_chars}")
+    print(f"Приблизно токенів: {tokens:.0f}")
+    print(f"Вікно моделі: {config.NUM_CTX}")
+
+    if tokens <= config.NUM_CTX:
+        problems.append(
+            "Документи вміщуються у вікно моделі. "
+            "Необхідно збільшити обсяг корпусу."
         )
 
-        top_score = (
-            round(results[0]["score"], 3)
-            if results
-            else 0
-        )
+    print(f"Питань: {len(cases)} ({dict(kinds)})")
 
-        if expected_source is None:
-            # Без еталонного джерела не можна автоматично
-            # визначити, чи агент правильно відмовиться.
-            status = "MANUAL"
-        elif top_source == expected_source:
-            status = "PASS"
-            correct += 1
-        else:
-            status = "FAIL"
+    if problems:
+        print("\nПроблеми:")
 
-        rows.append({
-            "id": case["id"],
-            "type": case["type"],
-            "question": question,
-            "expected": expected_answer or "",
-            "expected_source": expected_source or "",
-            "top_source": top_source,
-            "top_score": top_score,
-            "status": status,
-        })
+        for problem in problems:
+            print(" -", problem)
 
-        print(
-            f"{case['id']}: {status} | "
-            f"джерело={top_source} | "
-            f"score={top_score}"
-        )
+        sys.exit(1)
 
-    path = "results/rag_retrieval_cases.csv"
-
-    with open(
-        path,
-        "w",
-        newline="",
-        encoding="utf-8-sig",
-    ) as file:
-        writer = csv.DictWriter(
-            file,
-            fieldnames=list(rows[0].keys()),
-        )
-        writer.writeheader()
-        writer.writerows(rows)
-
-    answerable = sum(
-        case.get("source") is not None
-        for case in cases
-    )
-
-    print()
-    print(f"Правильне джерело TOP-1: {correct}/{answerable}")
-    print("Запитання без відповіді: потребують окремої перевірки")
-    print(f"Результати збережено: {path}")
+    print("\nУсе гаразд")
 
 
 if __name__ == "__main__":

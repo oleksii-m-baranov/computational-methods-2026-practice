@@ -1,9 +1,8 @@
-
-# Секретні налаштування
+# Secret settings
 .env
 .env.*
 
-# Віртуальне середовище
+# Virtual environment
 venv/
 .venv/
 
@@ -12,13 +11,10 @@ __pycache__/
 *.pyc
 *.pyo
 
-# Локальний FAISS-індекс
-index/*.faiss
-
-# Старі звіти
+# Old reports
 report1.docx
 report1.pdf
 
-# Тимчасові результати
+# Temporary results
 results/*_backup.csv
 results/*_old.csv

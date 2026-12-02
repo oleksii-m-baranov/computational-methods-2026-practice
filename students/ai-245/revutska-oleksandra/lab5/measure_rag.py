@@ -1,264 +1,353 @@
+"""Вимірювання RAG-агента для описів A/B/C.
 
-"""Порівняння шести конфігурацій чанкінгу RAG."""
+Запуск:
+    python measure_rag.py B 1
+    python measure_rag.py
+    python measure_rag.py --resume
+"""
 
+import argparse
 import csv
 import json
+import statistics
 from pathlib import Path
 
-import faiss
-import numpy as np
-
+import agent
 import config
-from chunking import load_documents, make_chunks
-from embedder import embed_texts
+
+from evaluate_answers import evaluate
+from langfuse import get_client, propagate_attributes
+from utils.lab_logger import custom_logger
 
 
-CONFIGURATIONS = [
-    {
-        "name": "fixed_400",
-        "method": "fixed",
-        "size": 400,
-        "overlap": 0,
-        "with_title": False,
-    },
-    {
-        "name": "fixed_800",
-        "method": "fixed",
-        "size": 800,
-        "overlap": 0,
-        "with_title": False,
-    },
-    {
-        "name": "fixed_800_overlap",
-        "method": "fixed",
-        "size": 800,
-        "overlap": 100,
-        "with_title": False,
-    },
-    {
-        "name": "paragraphs_400",
-        "method": "paragraphs",
-        "size": 400,
-        "overlap": 0,
-        "with_title": False,
-    },
-    {
-        "name": "paragraphs_800",
-        "method": "paragraphs",
-        "size": 800,
-        "overlap": 0,
-        "with_title": False,
-    },
-    {
-        "name": "paragraphs_800_title",
-        "method": "paragraphs",
-        "size": 800,
-        "overlap": 0,
-        "with_title": True,
-    },
+CONFIGS = ["A", "B", "C"]
+
+OUTPUT = Path("results/rag.csv")
+
+FIELDS = [
+    "config",
+    "repeat",
+    "id",
+    "kind",
+    "question",
+    "must_contain",
+    "expected",
+    "searches",
+    "hit",
+    "correct",
+    "category",
+    "top_score",
+    "answer",
+    "status",
+    "steps",
+    "prompt_tokens",
+    "completion_tokens",
+    "total_tokens",
+    "seconds",
+    "search_docs_calls",
+    "queries",
+    "retrieval",
 ]
 
 
-def source_name(chunk):
-    return Path(chunk["source"]).name
-
-
-def evaluate_configuration(setting, documents, cases, query_vectors):
-    chunks = make_chunks(
-        documents,
-        method=setting["method"],
-        size=setting["size"],
-        overlap=setting["overlap"],
-        with_title=setting["with_title"],
-    )
-
-    if not chunks:
-        raise RuntimeError(
-            f"Немає чанків для {setting['name']}"
-        )
-
-    vectors = embed_texts(
-        [chunk["text"] for chunk in chunks]
-    )
-
-    index = faiss.IndexFlatIP(vectors.shape[1])
-    index.add(np.asarray(vectors, dtype=np.float32))
-
-    scores, indices = index.search(
-        np.asarray(query_vectors, dtype=np.float32),
-        min(3, len(chunks)),
-    )
-
-    correct_top1 = 0
-    correct_top3 = 0
-    evaluated = 0
-    details = []
-
-    for position, case in enumerate(cases):
-        expected_source = case.get("source")
-
-        retrieved = [
-            {
-                "source": source_name(chunks[int(idx)]),
-                "score": float(score),
-            }
-            for score, idx in zip(
-                scores[position],
-                indices[position],
-            )
-            if idx >= 0
-        ]
-
-        top1 = retrieved[0] if retrieved else None
-
-        if expected_source is None:
-            status = "MANUAL"
-        else:
-            evaluated += 1
-
-            top1_match = (
-                top1 is not None
-                and top1["source"] == expected_source
-            )
-
-            top3_match = any(
-                item["source"] == expected_source
-                for item in retrieved
-            )
-
-            correct_top1 += int(top1_match)
-            correct_top3 += int(top3_match)
-
-            status = "PASS" if top1_match else "FAIL"
-
-        details.append({
-            "configuration": setting["name"],
-            "case_id": case["id"],
-            "type": case["type"],
-            "expected_source": expected_source or "",
-            "top1_source": (
-                top1["source"] if top1 else ""
-            ),
-            "top1_score": (
-                round(top1["score"], 4)
-                if top1 else 0
-            ),
-            "top3_sources": "; ".join(
-                item["source"] for item in retrieved
-            ),
-            "status": status,
-        })
-
-    summary = {
-        "configuration": setting["name"],
-        "method": setting["method"],
-        "chunk_size": setting["size"],
-        "overlap": setting["overlap"],
-        "with_title": setting["with_title"],
-        "chunks": len(chunks),
-        "evaluated": evaluated,
-        "top1_correct": correct_top1,
-        "top1_accuracy": round(
-            correct_top1 / evaluated, 4
-        ) if evaluated else 0,
-        "top3_correct": correct_top3,
-        "top3_accuracy": round(
-            correct_top3 / evaluated, 4
-        ) if evaluated else 0,
-    }
-
-    return summary, details
-
-
-def save_csv(path, rows):
-    if not rows:
-        return
-
+def load_cases():
     with open(
-        path,
-        "w",
-        newline="",
+        "rag_cases.json",
         encoding="utf-8-sig",
-    ) as file:
+    ) as f:
+        return json.load(f)
+
+
+def load_rows():
+    if not OUTPUT.exists():
+        return []
+
+    with OUTPUT.open(
+        encoding="utf-8-sig",
+        newline="",
+    ) as f:
+        reader = csv.DictReader(f)
+
+        if reader.fieldnames != FIELDS:
+            return []
+
+        return list(reader)
+
+
+def save_rows(rows):
+    OUTPUT.parent.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    temporary = OUTPUT.with_suffix(".tmp")
+
+    with temporary.open(
+        "w",
+        encoding="utf-8",
+        newline="",
+    ) as f:
         writer = csv.DictWriter(
-            file,
-            fieldnames=list(rows[0].keys()),
+            f,
+            fieldnames=FIELDS,
         )
+
         writer.writeheader()
         writer.writerows(rows)
 
+    temporary.replace(OUTPUT)
+
+
+def row_key(row):
+    return (
+        row["config"],
+        int(row["repeat"]),
+        row["id"],
+    )
+
+
+def run_case(name, repeat, case, log_name):
+    run_id = f"{name}-r{repeat}-{case['id']}"
+
+    config.DOCS_DESCRIPTION = name
+    config.RUN_TAG = f"rag-{name}"
+    config.LAB_LOGFILE_NAME = log_name
+
+    logger = custom_logger(
+        log_name,
+        overwrite=False,
+    )
+
+    logger.info(f"\n##### {run_id}")
+
+    with propagate_attributes(
+        trace_name=f"rag-{run_id}",
+        tags=[f"rag-{name}"],
+    ):
+        answer = agent.run_agent(
+            case["question"],
+            log_overwrite=False,
+        )
+
+    stats = agent.LAST_RUN
+    trace = stats["retrieval"]
+
+    verdict = evaluate(
+        case,
+        answer,
+        trace,
+    )
+
+    top_score = (
+        trace[0]["top_score"]
+        if trace else None
+    )
+
+    return {
+        "config": name,
+        "repeat": repeat,
+        "id": case["id"],
+        "kind": case["kind"],
+        "question": case["question"],
+        "must_contain": case["must_contain"],
+        "expected": case["expected"],
+        "searches": verdict["searches"],
+        "hit": verdict["hit"],
+        "correct": verdict["correct"],
+        "category": verdict["category"],
+        "top_score": (
+            round(top_score, 4)
+            if top_score is not None
+            else ""
+        ),
+        "answer": answer or "",
+        "status": stats["status"],
+        "steps": stats["steps"],
+        "prompt_tokens": stats["prompt_tokens"],
+        "completion_tokens": stats["completion_tokens"],
+        "total_tokens": stats["total_tokens"],
+        "seconds": stats["seconds"],
+        "search_docs_calls": stats["search_docs_calls"],
+        "queries": json.dumps(
+            [item["query"] for item in trace],
+            ensure_ascii=False,
+        ),
+        "retrieval": json.dumps(
+            trace,
+            ensure_ascii=False,
+        ),
+    }
+
+
+def print_summary(rows, names):
+    print("\n=== ПІДСУМОК ===")
+
+    for name in names:
+        part = [
+            row for row in rows
+            if row["config"] == name
+        ]
+
+        if not part:
+            continue
+
+        answerable = [
+            row for row in part
+            if row["kind"] != "none"
+        ]
+
+        correct = sum(
+            int(row["correct"])
+            for row in answerable
+        )
+
+        searched = sum(
+            int(row["searches"]) > 0
+            for row in answerable
+        )
+
+        median_steps = statistics.median(
+            int(row["steps"])
+            for row in part
+        )
+
+        print(
+            f"{name}: "
+            f"правильно {correct}/{len(answerable)} | "
+            f"шукав {searched}/{len(answerable)} | "
+            f"кроків, медіана: {median_steps}"
+        )
+
+    print(f"\nРядків у CSV: {len(rows)}")
+    print(f"Результати: {OUTPUT}")
+
 
 def main():
-    with open(
-        "rag_cases.json",
-        "r",
-        encoding="utf-8",
-    ) as file:
-        cases = json.load(file)
+    parser = argparse.ArgumentParser()
 
-    documents = load_documents(config.DOC_DIRS)
-
-    print(f"Документів: {len(documents)}")
-    print(f"Тестових запитань: {len(cases)}")
-    print("Обчислюємо ембединги запитань...")
-
-    query_vectors = embed_texts(
-        [case["question"] for case in cases]
+    parser.add_argument(
+        "variant",
+        nargs="?",
+        choices=CONFIGS,
     )
 
-    summaries = []
-    all_details = []
+    parser.add_argument(
+        "repeats",
+        nargs="?",
+        type=int,
+        default=3,
+    )
 
-    for setting in CONFIGURATIONS:
-        print()
-        print("=" * 55)
-        print("Конфігурація:", setting["name"])
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+    )
 
-        summary, details = evaluate_configuration(
-            setting,
-            documents,
-            cases,
-            query_vectors,
-        )
+    args = parser.parse_args()
 
-        summaries.append(summary)
-        all_details.extend(details)
+    if args.repeats < 1:
+        parser.error("Кількість повторів має бути >= 1")
 
-        print("Кількість чанків:", summary["chunks"])
+    names = (
+        [args.variant]
+        if args.variant
+        else CONFIGS
+    )
+
+    cases = load_cases()
+    rows = load_rows()
+
+    if not args.resume:
+        rows = [
+            row for row in rows
+            if row["config"] not in names
+        ]
+
+        save_rows(rows)
+
+    completed = {
+        row_key(row)
+        for row in rows
+    }
+
+    total = (
+        len(names)
+        * args.repeats
+        * len(cases)
+    )
+
+    progress = 0
+
+    print(f"Модель: {config.MODEL}")
+    print(f"NUM_CTX: {config.NUM_CTX}")
+    print(f"TOP_K: {config.TOP_K}")
+    print(f"MIN_SCORE: {config.MIN_SCORE}")
+    print(f"Заплановано запусків: {total}")
+
+    try:
+        for repeat in range(1, args.repeats + 1):
+            for name in names:
+
+                log_name = f"rag_{name}-r{repeat}"
+
+                custom_logger(
+                    log_name,
+                    overwrite=not args.resume,
+                )
+
+                for case in cases:
+                    key = (
+                        name,
+                        repeat,
+                        case["id"],
+                    )
+
+                    progress += 1
+
+                    if key in completed:
+                        print(
+                            f"[{progress}/{total}] "
+                            f"{key}: вже виконано",
+                            flush=True,
+                        )
+                        continue
+
+                    print(
+                        f"\n[{progress}/{total}] "
+                        f"{name}-r{repeat}-{case['id']}",
+                        flush=True,
+                    )
+
+                    row = run_case(
+                        name,
+                        repeat,
+                        case,
+                        log_name,
+                    )
+
+                    rows.append(row)
+                    completed.add(key)
+
+                    save_rows(rows)
+
+                    print(
+                        f"Категорія: {row['category']} | "
+                        f"correct={row['correct']} | "
+                        f"hit={row['hit']} | "
+                        f"час={row['seconds']} с",
+                        flush=True,
+                    )
+
+    except KeyboardInterrupt:
         print(
-            "TOP-1:",
-            f"{summary['top1_correct']}/"
-            f"{summary['evaluated']}",
-        )
-        print(
-            "TOP-3:",
-            f"{summary['top3_correct']}/"
-            f"{summary['evaluated']}",
+            "\nЕксперимент перервано. "
+            "Завершені результати збережено."
         )
 
-    output_dir = Path("results")
-    output_dir.mkdir(exist_ok=True)
+    finally:
+        get_client().flush()
 
-    save_csv(
-        output_dir / "rag_chunking_summary.csv",
-        summaries,
-    )
-
-    save_csv(
-        output_dir / "rag_chunking_details.csv",
-        all_details,
-    )
-
-    print()
-    print("=" * 55)
-    print("ЕКСПЕРИМЕНТ ЗАВЕРШЕНО")
-    print("Збережено:")
-    print("results/rag_chunking_summary.csv")
-    print("results/rag_chunking_details.csv")
-    print()
-    print(
-        "Основний FAISS-індекс не змінювався."
-    )
+    print_summary(rows, names)
 
 
 if __name__ == "__main__":
