@@ -1,0 +1,4 @@
+﻿config,runs,answerable,correct,searched,hit,none_correct,median_steps,median_prompt_tokens,median_completion_tokens,median_total_tokens,median_seconds,total_seconds,search_docs_calls,empty_answers
+A,30,24,0,0,0,3,1.0,2058.5,111.0,2171.0,38.35,1266.3,0,6
+B,30,24,0,0,0,6,1.0,2135.0,87.0,2249.5,31.35,1212.5,3,12
+C,30,24,0,0,0,6,1.0,1842.5,167.0,2003.0,48.150000000000006,1575.3,0,3
