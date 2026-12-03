@@ -1,0 +1,10 @@
+﻿mode,repeat,elapsed_seconds,correct,steps,prompt_tokens,completion_tokens,total_tokens,max_prompt_tokens,compressions,repeated_calls,cache_hits,cache_misses
+none,1,14.16,False,2,3665,676,4341,2433,0,0,0,0
+none,2,12.79,False,2,3665,676,4341,2433,0,0,0,0
+none,3,13.11,False,2,3665,676,4341,2433,0,0,0,0
+trim,1,13.93,False,2,3665,676,4341,2433,0,0,0,0
+trim,2,14.44,False,2,3665,676,4341,2433,0,0,0,0
+trim,3,14.62,False,2,3665,676,4341,2433,0,0,0,0
+trim+state,1,14.64,False,2,3665,676,4341,2433,0,0,0,0
+trim+state,2,15.18,False,2,3665,676,4341,2433,0,0,0,0
+trim+state,3,15.2,False,2,3665,676,4341,2433,0,0,0,0

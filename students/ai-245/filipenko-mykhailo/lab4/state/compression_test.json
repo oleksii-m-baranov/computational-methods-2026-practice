@@ -1,0 +1,12 @@
+[
+  {
+    "tool": "search_laptops",
+    "arguments": "{\"query\":\"StudyNova 14\"}",
+    "result": "StudyNova 14"
+  },
+  {
+    "tool": "laptop_info",
+    "arguments": "{\"model\":\"StudyNova 14\"}",
+    "result": "Ціна: 22000 грн, на складі: 5 шт."
+  }
+]
