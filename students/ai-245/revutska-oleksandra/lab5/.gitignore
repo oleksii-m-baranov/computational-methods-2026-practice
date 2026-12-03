@@ -1,0 +1,20 @@
+# Secret settings
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Old reports
+report1.docx
+report1.pdf
+
+# Temporary results
+results/*_backup.csv
+results/*_old.csv
