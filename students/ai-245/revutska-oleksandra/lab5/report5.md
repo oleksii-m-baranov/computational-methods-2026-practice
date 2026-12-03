@@ -465,7 +465,7 @@ python check_filter.py
 
 **Рисунок 7 — Визначення порогу схожості та перевірка фільтрації**
 
-[ВСТАВИТИ СКРІНШОТ: check_retrieval.py scores або check_filter.py]
+<img width="986" height="524" alt="image" src="https://github.com/user-attachments/assets/26e89c5b-242b-40da-aa28-7f8cfddb189f" />
 
 ## 5. Підключення пошуку до агента
 
@@ -535,7 +535,7 @@ python try_tool.py no_answer_01
 
 **Рисунок 8 — Перевірка search_docs через dispatcher.call_tool**
 
-[ВСТАВИТИ СКРІНШОТ: try_tool.py direct_01 та try_tool.py no_answer_01]
+<img width="1036" height="1014" alt="image" src="https://github.com/user-attachments/assets/afdc2ec0-ded1-4654-a604-ebf1a7f5cc43" />
 
 ### 5.3. Перевірка повного ланцюжка з моделлю
 
@@ -726,7 +726,7 @@ python rag_report.py
 
 **Рисунок 9 — Підсумкові результати експерименту A/B/C**
 
-[ВСТАВИТИ СКРІНШОТ: rag_report.py]
+<img width="980" height="604" alt="image" src="https://github.com/user-attachments/assets/7cb8bfba-b9f9-4fbc-a200-0ca5de9d22ca" />
 
 ## 7. Аналіз логів і трас Langfuse
 
@@ -914,14 +914,13 @@ total_tokens=4443, seconds=39.9
 
 **Рисунок 11 — Вхід і вихід вузла call_tool для search_docs**
 
-[ВСТАВИТИ СКРІНШОТ: langfuse_B_search.png]
+<img width="1700" height="1136" alt="image" src="https://github.com/user-attachments/assets/31693aa3-6bbf-4d0c-9cb7-17f4460e780d" />
 
 У першому виклику мовної моделі розгорнуто опис інструмента `search_docs`. Видно докладний опис B із переліком тем документів, правилами формування запиту та рекомендаціями щодо відповіді за відсутності інформації.
 
 **Рисунок 12 — Розгорнутий опис search_docs у трасі B**
 
 <img width="1280" height="747" alt="image" src="https://github.com/user-attachments/assets/463bd390-d2f7-43cb-a444-a3cb986fd9e5" />
-
 
 ### 7.7. Аналіз трас Langfuse для опису C
 
@@ -1066,11 +1065,11 @@ python agent_runner.py
 
 **Рисунок 14 — Результати повторного запуску п'яти задач ЛР4**
 
-[ВСТАВИТИ СКРІНШОТ: run_lab4_same5]
+<img width="1008" height="442" alt="image" src="https://github.com/user-attachments/assets/991c21bc-e8b8-41d9-b0b9-fbcedb2da95d" />
 
 **Рисунок 15 — Результати запуску п'яти задач ЛР5**
 
-[ВСТАВИТИ СКРІНШОТ: agent_runner.py]
+<img width="1016" height="432" alt="image" src="https://github.com/user-attachments/assets/cc7f9835-aa79-4c2d-ac82-7ab1decd5192" />
 
 ## 9. Відповіді на контрольні питання
 
