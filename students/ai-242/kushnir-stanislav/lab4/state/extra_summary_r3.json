@@ -1,0 +1,86 @@
+[
+  {
+    "tool": "search_laptops",
+    "args": {
+      "query": "навчання"
+    },
+    "result": "LearnPad 14"
+  },
+  {
+    "tool": "search_laptops",
+    "args": {
+      "query": "тестування"
+    },
+    "result": "DevBox 16"
+  },
+  {
+    "tool": "search_laptops",
+    "args": {
+      "query": "ігри"
+    },
+    "result": "TurboPlay G7 | ArenaX 17"
+  },
+  {
+    "tool": "search_laptops",
+    "args": {
+      "query": "дизайн"
+    },
+    "result": "PixelStudio 16 | ColorLab 15"
+  },
+  {
+    "tool": "search_laptops",
+    "args": {
+      "query": "мобільна"
+    },
+    "result": "WorkMate 14"
+  },
+  {
+    "tool": "search_laptops",
+    "args": {
+      "query": "презентації"
+    },
+    "result": "SlimAir 13"
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "LearnPad 14"
+    },
+    "result": "Ціна: 27000 грн, на складі: 4 шт., гарантія: 12 міс."
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "DevBox 16"
+    },
+    "result": "Ціна: 56000 грн, на складі: 3 шт., гарантія: 24 міс."
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "TurboPlay G7"
+    },
+    "result": "Ціна: 62000 грн, на складі: 5 шт., гарантія: 24 міс."
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "PixelStudio 16"
+    },
+    "result": "Ціна: 79000 грн, на складі: 2 шт., гарантія: 36 міс."
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "WorkMate 14"
+    },
+    "result": "Ціна: 33000 грн, на складі: 6 шт., гарантія: 12 міс."
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "SlimAir 13"
+    },
+    "result": "Ціна: 52000 грн, на складі: 3 шт., гарантія: 24 міс."
+  }
+]
