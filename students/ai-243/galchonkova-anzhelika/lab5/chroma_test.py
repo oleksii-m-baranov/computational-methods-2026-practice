@@ -17,3 +17,4 @@ default_top = ChromaIndex(chunks, vectors, "chroma_default", None).search(questi
 print("FAISS, схожість           :", round(faiss_top["score"], 4))
 print("Chroma cosine, відстань   :", round(cosine_top["distance"], 4))
 print("Chroma за замовчуванням   :", round(default_top["distance"], 4))
+print("Чанки збігаються          :", faiss_top["text"] == cosine_top["text"] == default_top["text"])
