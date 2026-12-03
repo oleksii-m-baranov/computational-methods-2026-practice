@@ -5,7 +5,7 @@ load_dotenv()
 BASE_URL = "http://localhost:11434/v1"
 API_KEY = "ollama"
 
-MODEL = "qwen25-3k"
+MODEL = "qwen25-4k"
 MAX_STEPS = 6
 TEMPERATURE = 0
 
@@ -28,7 +28,7 @@ SYSTEM = """Ти помічник тренажерного залу. Підби�
 
 LAB_LOGFILE_NAME = "lab4"
 
-NUM_CTX = 3072
+NUM_CTX = 4096
 MAX_STEPS_LONG = 25
 
 COMPRESS = "none"         # "none", "trim" або "summary"
