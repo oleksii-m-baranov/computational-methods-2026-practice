@@ -1,3 +1,4 @@
+
 """Перевірка інструмента search_docs через диспетчер, без моделі.
 
 Запуск:
@@ -7,6 +8,10 @@
 
 import json
 import sys
+
+from dotenv import load_dotenv
+
+load_dotenv()
 
 import dispatcher
 
