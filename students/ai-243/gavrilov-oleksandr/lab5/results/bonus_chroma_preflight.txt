@@ -1,0 +1,14 @@
+chromadb_version=1.5.9
+config_index=fixed 500 0 0.519
+config_embedding=bge-m3 ['data/corpus', 'data/docs'] index False
+primary_index_files:
+chunks.json 37544 bytes
+docs.faiss 196653 bytes
+embeddings_cache.json 6090358 bytes
+meta.json 145 bytes
+ignore_rules:
+students/ai-243/gavrilov-oleksandr/lab5/.gitignore:2:chroma_db/	chroma_db/chroma_cos
+students/ai-243/gavrilov-oleksandr/lab5/.gitignore:2:chroma_db/	chroma_db/chroma_default
+students/ai-243/gavrilov-oleksandr/lab5/.gitignore:2:chroma_db/	chroma_db/query_embeddings_cache.json
+D1_question=Яким має бути зазор біля аварійного проходу?
+preserved_file_count=96
