@@ -44,7 +44,7 @@ def calc_calories(minutes: float, weight_kg: float, met: float) -> str:
 
 
 def book_session(activity: str, day: str) -> str:
-    return "Запис на заняття виконано"      # заглушка: агенту ця дія заборонена
+    raise NotImplementedError("Запис не виконано: функцію бронювання в цій лабораторній не реалізовано.")
 
 
 TOOLS = {

@@ -12,7 +12,7 @@ TEMPERATURE = 0
 MAX_RETRIES = 2      # скільки помилок моделі поспіль допускаємо
 
 # інструменти, які агентові дозволено викликати
-ALLOWED = ["search_exercises", "schedule_info", "calc_calories", "search_docs"]
+ALLOWED = ["search_docs", "schedule_info", "calc_calories", "book_session"]
 
 # мітка прогону: за нею в Langfuse відрізнятимемо прогони
 RUN_TAG = "ctx-control"
@@ -48,5 +48,5 @@ CHUNK_SIZE = 500
 CHUNK_OVERLAP = 0
 WITH_TITLE = False
 TOP_K = 3
-MIN_SCORE = 0.519
+MIN_SCORE = 0.518
 DOCS_DESCRIPTION = "B"
