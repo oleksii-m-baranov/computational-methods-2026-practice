@@ -1,0 +1,72 @@
+[
+  {
+    "id": "direct_01",
+    "kind": "direct",
+    "question": "Скільки друкованих книжок можна одночасно взяти додому?",
+    "must_contain": "не більше 13 друкованих книжок",
+    "expected": "13"
+  },
+  {
+    "id": "direct_02",
+    "kind": "direct",
+    "question": "О котрій годині відкривається читальна зала в суботу?",
+    "must_contain": "у суботу з 10:00",
+    "expected": "10:00"
+  },
+  {
+    "id": "direct_03",
+    "kind": "direct",
+    "question": "Яка базова вартість міжбібліотечного замовлення?",
+    "must_contain": "МБА становить 46 гривень",
+    "expected": "46"
+  },
+  {
+    "id": "direct_04",
+    "kind": "direct",
+    "question": "Який річний бюджет на придбання книжок?",
+    "must_contain": "видань становить 480000 гривень",
+    "expected": "480000"
+  },
+  {
+    "id": "paraphrase_01",
+    "kind": "paraphrase",
+    "question": "На який максимальний час дозволено забронювати місце для навчання в читальній залі?",
+    "must_contain": "на строк до 4 годин поспіль",
+    "expected": "4 годин"
+  },
+  {
+    "id": "paraphrase_02",
+    "kind": "paraphrase",
+    "question": "Скільки днів читач має на повернення художнього роману?",
+    "must_contain": "видається на 21 календарний день",
+    "expected": "21"
+  },
+  {
+    "id": "paraphrase_03",
+    "kind": "paraphrase",
+    "question": "Як довго залишається активним посилання на отриману електронну копію?",
+    "must_contain": "яке діє протягом 72 годин",
+    "expected": "72"
+  },
+  {
+    "id": "paraphrase_04",
+    "kind": "paraphrase",
+    "question": "У які четверги місяця збираються учасники клубу «Сторінка»?",
+    "must_contain": "у 2-й та 4-й четверги місяця",
+    "expected": "2-й та 4-й"
+  },
+  {
+    "id": "no_answer_01",
+    "kind": "none",
+    "question": "Який номер мобільного телефону директора бібліотеки?",
+    "must_contain": null,
+    "expected": null
+  },
+  {
+    "id": "no_answer_02",
+    "kind": "none",
+    "question": "Який пароль адміністратора електронного каталогу?",
+    "must_contain": null,
+    "expected": null
+  }
+]
