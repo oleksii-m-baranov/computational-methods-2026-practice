@@ -1,0 +1,11 @@
+[
+  {
+    "tool": "calculate",
+    "args": {
+      "operation": "sub",
+      "a": 5,
+      "b": 0
+    },
+    "result": "5.0"
+  }
+]
