@@ -1,0 +1,131 @@
+[
+  {
+    "tool": "search_service",
+    "args": {
+      "query": "масла"
+    },
+    "result": "заміна масла"
+  },
+  {
+    "tool": "price_info",
+    "args": {
+      "service": "заміна масла"
+    },
+    "result": "Робота: 400 грн, деталь: 250 грн за шт., нормо-годин: 1"
+  },
+  {
+    "tool": "calc_total",
+    "args": {
+      "work_price": 400,
+      "part_price": 250,
+      "quantity": 4
+    },
+    "result": "1400.0 грн"
+  },
+  {
+    "tool": "search_service",
+    "args": {
+      "query": "свічок"
+    },
+    "result": "заміна свічок запалювання"
+  },
+  {
+    "tool": "price_info",
+    "args": {
+      "service": "заміна свічок запалювання"
+    },
+    "result": "Робота: 450 грн, деталь: 600 грн за шт., нормо-годин: 1"
+  },
+  {
+    "tool": "calc_total",
+    "args": {
+      "work_price": 450,
+      "part_price": 600,
+      "quantity": 4
+    },
+    "result": "2850.0 грн"
+  },
+  {
+    "tool": "search_service",
+    "args": {
+      "query": "колодок"
+    },
+    "result": "заміна гальмівних колодок"
+  },
+  {
+    "tool": "price_info",
+    "args": {
+      "service": "заміна гальмівних колодок"
+    },
+    "result": "Робота: 600 грн, деталь: 900 грн за шт., нормо-годин: 1.5"
+  },
+  {
+    "tool": "calc_total",
+    "args": {
+      "work_price": 600,
+      "part_price": 900,
+      "quantity": 2
+    },
+    "result": "2400.0 грн"
+  },
+  {
+    "tool": "search_service",
+    "args": {
+      "query": "амортизаторів"
+    },
+    "result": "заміна амортизаторів"
+  },
+  {
+    "tool": "price_info",
+    "args": {
+      "service": "заміна амортизаторів"
+    },
+    "result": "Робота: 1800 грн, деталь: 3200 грн за шт., нормо-годин: 3"
+  },
+  {
+    "tool": "calc_total",
+    "args": {
+      "work_price": 1800,
+      "part_price": 3200,
+      "quantity": 2
+    },
+    "result": "8200.0 грн"
+  },
+  {
+    "tool": "search_service",
+    "args": {
+      "query": "акумулятора"
+    },
+    "result": "заміна акумулятора"
+  },
+  {
+    "tool": "price_info",
+    "args": {
+      "service": "заміна акумулятора"
+    },
+    "result": "Робота: 300 грн, деталь: 2800 грн за шт., нормо-годин: 0.5"
+  },
+  {
+    "tool": "calc_total",
+    "args": {
+      "work_price": 300,
+      "part_price": 2800,
+      "quantity": 1
+    },
+    "result": "3100.0 грн"
+  },
+  {
+    "tool": "search_service",
+    "args": {
+      "query": "ременя"
+    },
+    "result": "заміна ременя ГРМ"
+  },
+  {
+    "tool": "price_info",
+    "args": {
+      "service": "заміна ременя ГРМ"
+    },
+    "result": "Робота: 2800 грн, деталь: 4200 грн за шт., нормо-годин: 5"
+  }
+]
