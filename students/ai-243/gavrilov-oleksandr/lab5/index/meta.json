@@ -1,7 +1,7 @@
 {
  "embed_model": "bge-m3",
- "method": "paragraphs",
- "size": 800,
+ "method": "fixed",
+ "size": 500,
  "overlap": 0,
  "with_title": false,
  "dirs": [

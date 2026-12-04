@@ -14,12 +14,11 @@ import sys
 from langfuse import get_client, propagate_attributes
 
 import agent
-import config
 import rag
 import schemas
 from utils.lab_logger import custom_logger
 
-CONFIGS = ["A", "B", "C"]                      # ключі зі schemas.RAG_DESCRIPTIONS
+CONFIGS = ["A", "B", "C"]
 names = [sys.argv[1]] if len(sys.argv) > 1 else CONFIGS
 repeats = int(sys.argv[2]) if len(sys.argv) > 2 else 3
 
@@ -36,18 +35,18 @@ def norm(text):
 
 
 def contains_value(answer, expected):
-    """Чи є очікуване значення у відповіді як окреме число або слово. Неправильні відповіді перевіряйте вручну."""
+    """Чи є очікуване значення у відповіді як окреме число або слово."""
     if not answer:
         return False
-    text = re.sub(r"(?<=\d)[  ](?=\d{3}\b)", "", answer)     # "1 000" -> "1000"
-    text = re.sub(r"(?<=\d),(?=\d)", ".", text)                   # "13,5" -> "13.5"
+    text = re.sub(r"(?<=\d)[  ](?=\d{3}\b)", "", answer)
+    text = re.sub(r"(?<=\d),(?=\d)", ".", text)
     if re.fullmatch(r"\d+(\.\d+)?", expected):
         return re.search(rf"(?<![\d.]){re.escape(expected)}(?!\d|\.\d)", text) is not None
     return expected.lower() in text.lower()
 
 
 def admits_unknown(answer):
-    """Чи визнає відповідь, що інформації немає. Автоматична перевірка груба: перегляньте ці відповіді вручну."""
+    """Чи визнає відповідь, що інформації немає."""
     return bool(answer) and any(word in answer.lower() for word in UNKNOWN)
 
 
@@ -61,22 +60,20 @@ def classify(case, searches, hit, correct):
     return "miss" if not hit else "ignored"
 
 
-os.makedirs("results", exist_ok=True)               # папку logs/ створює custom_logger
+os.makedirs("results", exist_ok=True)
 rows = []
 
-for repeat in range(1, repeats + 1):               # повтори - зовнішній цикл: описи чергуються
+for repeat in range(1, repeats + 1):
     for name in names:
         schemas.set_description("search_docs", schemas.RAG_DESCRIPTIONS[name])
-        # окремий лог на кожну пару опис+повтор: logs/rag_<опис>-r<повтор>.log
         log_name = f"rag_{name}-r{repeat}"
-        logger = custom_logger(log_name, overwrite=True)     # очищаємо файл один раз на початку серії
+        logger = custom_logger(log_name, overwrite=True)
 
         for case in cases:
             rag.TRACE.clear()
             run_id = f"{name}-r{repeat}-{case['id']}"
             logger.info(f"\n##### {run_id}")
             with propagate_attributes(trace_name=f"rag-{run_id}", tags=[f"rag-{name}"]):
-                # log_overwrite=False: агент дописує в той самий файл, а не стирає попередні питання
                 answer = agent.run_agent(case["question"], logfile_name=log_name,
                                          task_id=run_id, log_overwrite=False)
             searches = len(rag.TRACE)
@@ -96,7 +93,6 @@ for repeat in range(1, repeats + 1):               # повтори - зовні
 
 get_client().flush()
 
-# файл результатів: рядки цих описів замінюються новими, рядки інших лишаються
 path = "results/rag.csv"
 old = []
 if os.path.exists(path):
@@ -110,7 +106,7 @@ with open(path, "w", newline="", encoding="utf-8") as f:
 print("\n=== Підсумок ===")
 for name in names:
     part = [r for r in rows if r["config"] == name]
-    answerable = [r for r in part if r["kind"] !="none"]
+    answerable = [r for r in part if r["kind"] != "none"]
     print(f"{name}: правильно {sum(r['correct'] for r in answerable)}/{len(answerable)} | "
           f"викликали пошук у {sum(1 for r in answerable if r['searches'] > 0)}/{len(answerable)} | "
           f"кроків (медіана) {statistics.median(r['steps'] for r in part)}")

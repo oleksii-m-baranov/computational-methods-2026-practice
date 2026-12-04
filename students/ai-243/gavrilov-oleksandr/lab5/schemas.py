@@ -1,70 +1,48 @@
-"""Описи інструментів для різних конфігурацій агента."""
+"""Описи інструментів для моделі, згенеровані з класів аргументів."""
+import config
+from arguments import ARGS
 
 DESCRIPTIONS = {
-    "search_docs": {
-        "A": "Шукає інформацію про тренування та правила залу FitZone.",
-        "B": "Шукає в документах FitZone інформацію про техніку безпеки, тренування для початківців, відновлення й харчування, абонементи, заморожування та користування обладнанням.",
-        "C": "Шукає інформацію.",
-    },
-    "calculate": {
-        "A": "Виконує базові числові обчислення.",
-        "B": "Виконує точні арифметичні обчислення для числових показників.",
-        "C": "Виконує арифметичну дію над двома числами.",
-    },
+    "search_exercises": "Шукає вправи в каталозі за групою м'язів або рівнем складності. "
+                       "Повертає назви знайдених вправ одним рядком. "
+                       "Використовуй завжди, коли користувач описує, що хоче тренувати, "
+                       "або питає про вправи для певної групи м'язів чи рівня.",
+    "schedule_info": "Шукає заняття в розкладі тренажерного залу за назвою. "
+                     "Повертає день тижня, час початку та ім'я тренера. "
+                     "Використовуй, коли користувач питає, коли проходить конкретне заняття "
+                     "або хто його веде.",
+    "calc_calories": "Обчислює витрату калорій за формулою на основі тривалості тренування, "
+                     "ваги людини та коефіцієнта навантаження MET. "
+                     "Використовуй ЗАВЖДИ, коли треба порахувати калорії — не рахуй самостійно.",
 }
 
 RAG_DESCRIPTIONS = {
-    "A": DESCRIPTIONS["search_docs"]["A"],
-    "B": DESCRIPTIONS["search_docs"]["B"],
-    "C": DESCRIPTIONS["search_docs"]["C"],
+    "A": DESCRIPTIONS["search_exercises"],
+    "B": ("ЄДИНЕ джерело фактів про фітнес-клуб. Викликай ЗАВЖДИ, коли питання стосується правил, послуг, "
+          "строків, сум, лімітів або конкретних процедур; не відповідай із загальних знань чи пам'яті, "
+          "бо точні умови наведені лише в документах і можуть бути нетиповими. Документи охоплюють: "
+          "техніку безпеки в залі; програму для початківців; відновлення й харчування; "
+          "правила абонементів і заморожування; користування обладнанням. "
+          "Запит формулюй повним реченням українською. Відповідай лише за знайденими фрагментами; "
+          "якщо потрібного немає, скажи користувачу, що в документах цього не знайдено."),
+    "C": "Шукає інформацію.",
 }
+DESCRIPTIONS["search_docs"] = RAG_DESCRIPTIONS[config.DOCS_DESCRIPTION]
 
-SCHEMAS = [
-    {
+SCHEMAS = []
+for name in config.ALLOWED:
+    SCHEMAS.append({
         "type": "function",
         "function": {
-            "name": "search_docs",
-            "description": DESCRIPTIONS["search_docs"]["B"],
-            "parameters": {
-                "type": "object",
-                "properties": {
-                    "query": {
-                        "type": "string",
-                        "description": "Пошуковий запит українською мовою",
-                    }
-                },
-                "required": ["query"],
-            },
+            "name": name,
+            "description": DESCRIPTIONS[name],
+            "parameters": ARGS[name].model_json_schema(),
         },
-    },
-    {
-        "type": "function",
-        "function": {
-            "name": "calculate",
-            "description": DESCRIPTIONS["calculate"]["B"],
-            "parameters": {
-                "type": "object",
-                "properties": {
-                    "expression": {
-                        "type": "string",
-                        "description": "Арифметичний вираз для обчислення",
-                    }
-                },
-                "required": ["expression"],
-            },
-        },
-    },
-]
+    })
 
 
-def set_description(tool_name, desc):
-    if tool_name in DESCRIPTIONS and desc in RAG_DESCRIPTIONS.values():
-        for key, val in RAG_DESCRIPTIONS.items():
-            if val == desc and key in DESCRIPTIONS[tool_name]:
-                desc = DESCRIPTIONS[tool_name][key]
-                break
-    for schema in SCHEMAS:
-        if isinstance(schema, dict):
-            fn = schema.get("function", schema)
-            if isinstance(fn, dict) and fn.get("name") == tool_name:
-                fn["description"] = desc
+def set_description(name, text):
+    """Підміняє опис інструмента в SCHEMAS: це той самий список, який читає agent.py."""
+    for item in SCHEMAS:
+        if item["function"]["name"] == name:
+            item["function"]["description"] = text

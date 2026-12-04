@@ -1,2 +1,0 @@
-FROM qwen3:4b-instruct
-PARAMETER num_ctx 3072

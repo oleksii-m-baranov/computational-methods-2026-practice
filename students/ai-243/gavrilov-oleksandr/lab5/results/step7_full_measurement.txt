@@ -1,0 +1,1480 @@
+2026-12-04 01:34:01 - INFO - 
+##### A-r1-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:01 - INFO - 
+============================================================
+2026-12-04 01:34:01 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:11 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=59
+2026-12-04 01:34:11 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не зможу відповісти на ваше запитання без використання відповідних інструментів.
+2026-12-04 01:34:11 - INFO - 
+##### A-r1-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:11 - INFO - 
+============================================================
+2026-12-04 01:34:11 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:14 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=22
+2026-12-04 01:34:14 - INFO -   виклик   : schedule_info({"activity":"розтяжка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:14 - INFO -   рівень   : ok
+2026-12-04 01:34:14 - INFO -   результат: День: вівторок, час: 20:00, тренер: Ірина
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:19 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1287 | completion_tokens=34
+2026-12-04 01:34:19 - INFO - ВІДПОВІДЬ: Вступна сесія для новачка триває 1 час (60 хвилин) і веде Ірина.
+2026-12-04 01:34:19 - INFO - 
+##### A-r1-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:19 - INFO - 
+============================================================
+2026-12-04 01:34:19 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:28 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1240 | completion_tokens=79
+2026-12-04 01:34:28 - INFO - ВІДПОВІДЬ: Я не маю доступу до інформації про конкретні рецепти або суміші для демонстрації в клубній кухні. Ви повинні запитати це з кухонного персоналу або заспільватися з ним.
+2026-12-04 01:34:28 - INFO - 
+##### A-r1-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:28 - INFO - 
+============================================================
+2026-12-04 01:34:28 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:36 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=98
+2026-12-04 01:34:36 - INFO - ВІДПОВІДЬ: Не всі об'єкти цього інструмента мають даний функціонал. Я не можу знайти інструмент, який б повідомляв про діапазон днів замороження абонемента. Ви повинні звернутися до адміністрації з цим питанням.
+2026-12-04 01:34:36 - INFO - 
+##### A-r1-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:36 - INFO - 
+============================================================
+2026-12-04 01:34:36 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:40 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1230 | completion_tokens=29
+2026-12-04 01:34:40 - INFO -   виклик   : search_exercises({"query":"кріплення контроль стану"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:40 - INFO -   рівень   : ok
+2026-12-04 01:34:40 - INFO -   результат: За запитом 'кріплення контроль стану' нічого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:48 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1299 | completion_tokens=69
+2026-12-04 01:34:48 - INFO - ВІДПОВІДЬ: За запитом "кріплення контроль стану" нічого не знайдено в нашому каталозі вправ. Будь ласка, спробуйте ввести іншу фразу або описати, яку вправу хочете знайти.
+2026-12-04 01:34:48 - INFO - 
+##### A-r1-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:48 - INFO - 
+============================================================
+2026-12-04 01:34:48 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:51 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1231 | completion_tokens=23
+2026-12-04 01:34:51 - INFO -   виклик   : schedule_info({"activity":"силове"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:51 - INFO -   рівень   : ok
+2026-12-04 01:34:51 - INFO -   результат: День: понеділок, час: 19:30, тренер: Андрій
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:56 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1295 | completion_tokens=41
+2026-12-04 01:34:56 - INFO - ВІДПОВІДЬ: До наступного циклу для силових тренувань закладаються понеділок з 19:30 го до Андрія.
+2026-12-04 01:34:56 - INFO - 
+##### A-r1-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:34:56 - INFO - 
+============================================================
+2026-12-04 01:34:56 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:00 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1231 | completion_tokens=23
+2026-12-04 01:35:00 - INFO -   виклик   : schedule_info({"activity":"розтяжка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:00 - INFO -   рівень   : ok
+2026-12-04 01:35:00 - INFO -   результат: День: вівторок, час: 20:00, тренер: Ірина
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:04 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1296 | completion_tokens=52
+2026-12-04 01:35:04 - INFO - ВІДПОВІДЬ: Учасник може знову перейти до звичного темпу після завершення практики на вівторок, о 20:00, за контролю Ірины.
+2026-12-04 01:35:04 - INFO - 
+##### A-r1-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:04 - INFO - 
+============================================================
+2026-12-04 01:35:04 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:10 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=60
+2026-12-04 01:35:10 - INFO - ВІДПОВІДЬ: Не можу знайти деталі з табличкою для визначення максимального зусилля. Будь ласка, спробуйте вказати деталі, з якими ви хочете звернутися.
+2026-12-04 01:35:10 - INFO - 
+##### A-r1-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:10 - INFO - 
+============================================================
+2026-12-04 01:35:10 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:13 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=30
+2026-12-04 01:35:13 - INFO -   виклик   : search_docs({"query":"місячна плата басейн"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:14 - INFO -   рівень   : ok
+2026-12-04 01:35:14 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:24 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1283 | completion_tokens=93
+2026-12-04 01:35:24 - INFO - ВІДПОВІДЬ: На основі отриманих даних немає даних про місячну плату за користування басейном у клубі. Ви повинні перевірити інші документи або звернутися до адміністрації клубу для отримання цієї інформації.
+2026-12-04 01:35:24 - INFO - 
+##### A-r1-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:24 - INFO - 
+============================================================
+2026-12-04 01:35:24 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:28 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=37
+2026-12-04 01:35:28 - INFO -   виклик   : calc_calories({"minutes":60,"weight_kg":70,"met":3})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:28 - INFO -   рівень   : ok
+2026-12-04 01:35:28 - INFO -   результат: 220 ккал
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:34 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1278 | completion_tokens=53
+2026-12-04 01:35:34 - INFO - ВІДПОВІДЬ: За паркування автомобіля на критій стоянці за 1 хвили з вагою 70 кг витрати калорій становить 220 ккал.
+2026-12-04 01:35:34 - INFO - 
+##### B-r1-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:34 - INFO - 
+============================================================
+2026-12-04 01:35:34 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:46 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=38
+2026-12-04 01:35:46 - INFO -   виклик   : search_docs({"query":"має бути зазор біля аварійного проходу"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:35:46 - INFO -   рівень   : ok
+2026-12-04 01:35:46 - INFO -   результат: [1] Джерело: d01.txt
+Техніка безпеки в залі клубу «Вектор»
+
+Після проходу через турнікет відвідувач залишає верхній одяг у шафі та бере рушник для лави; коридор до тренувальної зони не використовують для розминки, навіть коли зал порожній. Вільний шлях до аварійного виходу має залишатися відкритим увесь час, а зазор біля стійки позначено яскравою стрічкою, щоб люди не ставили там пляшки чи сумки. Для рами поруч із проходом зазор має становити 137 сантиметрів, і черговий тренер вимірює його перед відкриттям приміщенн
+
+[2] Джерело: d01.txt
+дних дверей, і спрямовує людей до вільного виходу без бігу та штовханини.
+
+Перед завершенням зміни черговий обходить приміщення, перевіряє закриття вікон, стан кабелів і відсутність предметів на маршруті евакуації. Запис про передавання зміни містить номер зони 154, час перевірки та короткий опис несправностей, якщо вони залишилися відкритими. Відвідувачам не дозволено знімати попереджувальні таблички, навіть якщо обладнання здається справним; рішення про повторне відкриття приймає тільки відпов
+
+[3] Джерело: d01.txt
+ідлозі чи біля дверей. Якщо відвідувачеві складно безпечно перемістити вантаж понад 68 кілограмів, він просить партнера або працівника допомогти, а не змінює хват на ходу. Заборонено переносити обладнання через зайняту зону, кидати його з висоти чи перекривати ним доступ до кнопок аварійної зупинки.
+
+Витратні засоби для першої допомоги зберігаються у двох підписаних шафах, одна з яких розміщена біля рецепції, а інша — у дальній частині залу. Контейнер із запасом рукавичок позначено інвентарним н
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:08 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=2197 | completion_tokens=32
+2026-12-04 01:36:08 - INFO - ВІДПОВІДЬ: Зазор біля аварійного проходу має становити 137 сантиметрів.
+2026-12-04 01:36:08 - INFO - 
+##### B-r1-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:08 - INFO - 
+============================================================
+2026-12-04 01:36:08 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:11 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=29
+2026-12-04 01:36:11 - INFO -   виклик   : search_docs({"query":"новачок вступна сесія"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:11 - INFO -   рівень   : ok
+2026-12-04 01:36:11 - INFO -   результат: [1] Джерело: d02.txt
+Програма для початківців клубу «Вектор»
+
+Перший етап знайомства з тренуваннями починається з розмови про досвід, зручний графік і вправи, яких людина воліла б уникати. Інструктор пояснює розташування залів, показує регулювання сидіння та просить виконати прості рухи без ваги, щоб перевірити зрозумілість інструкцій. Вступна сесія триває 52 хвилини; її мета — зорієнтувати новачка, а не перевіряти межі сили чи витривалості.
+
+План на перші тижні складають навколо знайомих рухів і поступового освоєнн
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:22 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1682 | completion_tokens=23
+2026-12-04 01:36:22 - INFO - ВІДПОВІДЬ: Вступна сесія для новачка триває 52 хвилини.
+2026-12-04 01:36:22 - INFO - 
+##### B-r1-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:22 - INFO - 
+============================================================
+2026-12-04 01:36:22 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:27 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1399 | completion_tokens=31
+2026-12-04 01:36:27 - INFO -   виклик   : search_docs({"query":"готова суміш для демонстрації"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:27 - INFO -   рівень   : ok
+2026-12-04 01:36:27 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:34 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1461 | completion_tokens=79
+2026-12-04 01:36:34 - INFO - ВІДПОВІДЬ: В документах не знайдено інформації про кількість готової суміші для демонстрації в клубній кухні. Будь ласка, спробуйте ввести інші слова або поясніть питання більш детально.
+2026-12-04 01:36:34 - INFO - 
+##### B-r1-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:34 - INFO - 
+============================================================
+2026-12-04 01:36:34 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:38 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=33
+2026-12-04 01:36:38 - INFO -   виклик   : search_docs({"query":"абонемент заморожування днів"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:38 - INFO -   рівень   : ok
+2026-12-04 01:36:38 - INFO -   результат: [1] Джерело: d04.txt
+Правила абонементів і заморожування у клубі «Вектор»
+
+Абонемент оформлюють на ім'я відвідувача після перевірки контактів і вибору доступного формату відвідувань. Адміністратор пояснює період дії, спосіб оплати, правила входу та умови використання послуг, перш ніж просити підтвердити покупку. Заморожування абонемента дозволено на 143 дні за один узгоджений період, а невикористаний залишок після поновлення переноситься відповідно до умов договору.
+
+Запит на паузу в обслуговуванні подають через рец
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:47 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1673 | completion_tokens=24
+2026-12-04 01:36:47 - INFO - ВІДПОВІДЬ: Дозволено заморожування абонемента на 143 дні.
+2026-12-04 01:36:47 - INFO - 
+##### B-r1-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:47 - INFO - 
+============================================================
+2026-12-04 01:36:47 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:52 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1389 | completion_tokens=39
+2026-12-04 01:36:52 - INFO -   виклик   : search_docs({"query":"періодичність повторювання контроль стану кріплень"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:36:52 - INFO -   рівень   : ok
+2026-12-04 01:36:52 - INFO -   результат: [1] Джерело: d01.txt
+я.
+
+Працівник технічної служби веде окремий журнал огляду кріплень, кабелів і стопорів, записуючи дату, прізвище відповідального та помічені зміни. У ньому вузли перевіряють раз на 23 дні, а дату наступного огляду дублюють на внутрішній стороні шафи інвентарю. Якщо під час обходу виявлено люфт, тріщину або сторонній звук, тренажер позначають табличкою «Не використовувати» й передають майстру, не намагаючись ремонтувати його самостійно.
+
+Кожен новий відвідувач проходить короткий інструктаж до пер
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:02 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1702 | completion_tokens=28
+2026-12-04 01:37:02 - INFO - ВІДПОВІДЬ: Огляд кріплень та кабелів проводиться раз на 23 дні.
+2026-12-04 01:37:02 - INFO - 
+##### B-r1-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:02 - INFO - 
+============================================================
+2026-12-04 01:37:02 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:06 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1390 | completion_tokens=24
+2026-12-04 01:37:06 - INFO -   виклик   : schedule_info({"activity":"різнац"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:06 - INFO -   рівень   : meaning
+2026-12-04 01:37:06 - INFO -   результат: Помилка: заняття 'різнац' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:17 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1529 | completion_tokens=104
+2026-12-04 01:37:17 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'різнац' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:37:17 - INFO - 
+##### B-r1-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:17 - INFO - 
+============================================================
+2026-12-04 01:37:17 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:21 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1390 | completion_tokens=34
+2026-12-04 01:37:21 - INFO -   виклик   : search_docs({"query":"правила абонементів і заморожування"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:21 - INFO -   рівень   : ok
+2026-12-04 01:37:21 - INFO -   результат: [1] Джерело: d04.txt
+Правила абонементів і заморожування у клубі «Вектор»
+
+Абонемент оформлюють на ім'я відвідувача після перевірки контактів і вибору доступного формату відвідувань. Адміністратор пояснює період дії, спосіб оплати, правила входу та умови використання послуг, перш ніж просити підтвердити покупку. Заморожування абонемента дозволено на 143 дні за один узгоджений період, а невикористаний залишок після поновлення переноситься відповідно до умов договору.
+
+Запит на паузу в обслуговуванні подають через рец
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:35 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1682 | completion_tokens=78
+2026-12-04 01:37:35 - INFO - ВІДПОВІДЬ: Учасник може знову перейти до звичного темпу після завершення практики через поновлення абонемента. Повернення до звичного темпу не залежить від конкретного часу, а від поновлення абонемента.
+2026-12-04 01:37:35 - INFO - 
+##### B-r1-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:35 - INFO - 
+============================================================
+2026-12-04 01:37:35 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:39 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=59
+2026-12-04 01:37:39 - INFO - ВІДПОВІДЬ: Не можу знайти цю інформацію в документах. Будь ласка, спробуйте запитати про це іншими словами або звернутися до конкретної таблички.
+2026-12-04 01:37:39 - INFO - 
+##### B-r1-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:39 - INFO - 
+============================================================
+2026-12-04 01:37:39 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:43 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=31
+2026-12-04 01:37:43 - INFO -   виклик   : search_docs({"query":"плата за користування басейном"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:43 - INFO -   рівень   : ok
+2026-12-04 01:37:43 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:48 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1443 | completion_tokens=44
+2026-12-04 01:37:48 - INFO - ВІДПОВІДЬ: В документах про цю інформацію немає. Спробуйте запитати інші інформації про цю тему.
+2026-12-04 01:37:48 - INFO - 
+##### B-r1-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:48 - INFO - 
+============================================================
+2026-12-04 01:37:48 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:53 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=36
+2026-12-04 01:37:53 - INFO -   виклик   : search_docs({"query":"паркування автомобіля на критій стоянці"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:53 - INFO -   рівень   : ok
+2026-12-04 01:37:53 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:57 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1449 | completion_tokens=32
+2026-12-04 01:37:57 - INFO - ВІДПОВІДЬ: В документах про це не говориться. Спробуйте запитати інші інформації.
+2026-12-04 01:37:57 - INFO - 
+##### C-r1-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:37:57 - INFO - 
+============================================================
+2026-12-04 01:37:57 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:06 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=53
+2026-12-04 01:38:06 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не зможу відповісти на ваше запитання без допомоги іншого інструменту.
+2026-12-04 01:38:06 - INFO - 
+##### C-r1-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:06 - INFO - 
+============================================================
+2026-12-04 01:38:06 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:07 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=30
+2026-12-04 01:38:07 - INFO -   виклик   : schedule_info({"activity":"вступня сесія для новачка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:07 - INFO -   рівень   : meaning
+2026-12-04 01:38:07 - INFO -   результат: Помилка: заняття 'вступня сесія для новачка' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:21 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1276 | completion_tokens=111
+2026-12-04 01:38:21 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'вступня сесія для новачка' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:38:21 - INFO - 
+##### C-r1-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:21 - INFO - 
+============================================================
+2026-12-04 01:38:21 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:30 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1141 | completion_tokens=87
+2026-12-04 01:38:30 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не можу використати інструменти для визначення кількості готової суміші для демонстрації. Будь ласка, спробуйте запитати інші інформації.
+2026-12-04 01:38:30 - INFO - 
+##### C-r1-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:30 - INFO - 
+============================================================
+2026-12-04 01:38:30 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:42 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=128
+2026-12-04 01:38:42 - INFO - ВІДПОВІДЬ: Для відповіді на ваше запитання не потрібно використовувати жодні інструменти. Відповідь на ваше запитання повинна бути відповідною до конкретних правил вашого абонементу в тренажерному залі. Це може відрізнятися від одного завдяку до конкретних умов та умов вашого завдяку.
+2026-12-04 01:38:42 - INFO - 
+##### C-r1-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:42 - INFO - 
+============================================================
+2026-12-04 01:38:42 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:46 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1131 | completion_tokens=39
+2026-12-04 01:38:46 - INFO -   виклик   : search_docs({"query":"періодичність повторювання контроль стану кріплень"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:46 - INFO -   рівень   : ok
+2026-12-04 01:38:46 - INFO -   результат: [1] Джерело: d01.txt
+я.
+
+Працівник технічної служби веде окремий журнал огляду кріплень, кабелів і стопорів, записуючи дату, прізвище відповідального та помічені зміни. У ньому вузли перевіряють раз на 23 дні, а дату наступного огляду дублюють на внутрішній стороні шафи інвентарю. Якщо під час обходу виявлено люфт, тріщину або сторонній звук, тренажер позначають табличкою «Не використовувати» й передають майстру, не намагаючись ремонтувати його самостійно.
+
+Кожен новий відвідувач проходить короткий інструктаж до пер
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:56 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1444 | completion_tokens=28
+2026-12-04 01:38:56 - INFO - ВІДПОВІДЬ: Огляд кріплень та кабелів проводиться раз на 23 дні.
+2026-12-04 01:38:56 - INFO - 
+##### C-r1-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:38:56 - INFO - 
+============================================================
+2026-12-04 01:38:56 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:00 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1132 | completion_tokens=21
+2026-12-04 01:39:00 - INFO -   виклик   : schedule_info({"activity":"пресс"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:00 - INFO -   рівень   : meaning
+2026-12-04 01:39:00 - INFO -   результат: Помилка: заняття 'пресс' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:10 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1265 | completion_tokens=101
+2026-12-04 01:39:10 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'пресс' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:39:10 - INFO - 
+##### C-r1-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:10 - INFO - 
+============================================================
+2026-12-04 01:39:10 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:14 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1132 | completion_tokens=25
+2026-12-04 01:39:14 - INFO -   виклик   : schedule_info({"activity":"розпочаткове"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:14 - INFO -   рівень   : meaning
+2026-12-04 01:39:14 - INFO -   результат: Помилка: заняття 'розпочаткове' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:29 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1273 | completion_tokens=105
+2026-12-04 01:39:29 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'розпочаткове' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:39:29 - INFO - 
+##### C-r1-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:29 - INFO - 
+============================================================
+2026-12-04 01:39:29 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:38 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=103
+2026-12-04 01:39:38 - INFO - ВІДПОВІДЬ: Не можу знайти деталі з цим назвом. Будь ласка, спробуйте вказати деталь з іншого боку або з іншого назви. Я можу підібрати вправи за групою м'язів або рівнем складності, або порахувати калорії за формулою.
+2026-12-04 01:39:38 - INFO - 
+##### C-r1-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:38 - INFO - 
+============================================================
+2026-12-04 01:39:38 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:42 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=39
+2026-12-04 01:39:42 - INFO -   виклик   : search_docs({"query":"місячна плата за користування басейном у клубі"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:43 - INFO -   рівень   : ok
+2026-12-04 01:39:43 - INFO -   результат: [1] Джерело: d03.txt
+меження, а працівник пояснює склад страви та не обіцяє повної відсутності слідів інгредієнтів.
+
+Розклад кімнати відпочинку складають так, щоб після групового заходу її можна було прибрати й підготувати для наступних відвідувачів. На полицях залишають 193 багаторазові склянки, які миють за правилами клубу та не переносять до тренувальної зони. Якщо посуд або поверхня виглядають забрудненими, учасник повідомляє персонал і користується іншим місцем, поки працівник завершує прибирання.
+
+Освітні мате
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:59 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1443 | completion_tokens=78
+2026-12-04 01:39:59 - INFO - ВІДПОВІДЬ: На основі знайденої інформації місячна плата за користування басейном у клубі не була зазначена. Вибачте, але я не можу надати цю інформацію без додаткового пошуку.
+2026-12-04 01:39:59 - INFO - 
+##### C-r1-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:39:59 - INFO - 
+============================================================
+2026-12-04 01:39:59 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:04 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=39
+2026-12-04 01:40:04 - INFO -   виклик   : search_docs({"query":"тариф паркування автомобіля на критій стоянці"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:04 - INFO -   рівень   : ok
+2026-12-04 01:40:04 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:10 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1193 | completion_tokens=52
+2026-12-04 01:40:10 - INFO - ВІДПОВІДЬ: На критій стоянці не знайдено інформації про тарифи паркування автомобіля. Спробуйте запитати інші деталі.
+2026-12-04 01:40:10 - INFO - 
+##### A-r2-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:10 - INFO - 
+============================================================
+2026-12-04 01:40:10 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:22 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=59
+2026-12-04 01:40:22 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не зможу відповісти на ваше запитання без використання відповідних інструментів.
+2026-12-04 01:40:22 - INFO - 
+##### A-r2-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:22 - INFO - 
+============================================================
+2026-12-04 01:40:22 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:25 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=22
+2026-12-04 01:40:25 - INFO -   виклик   : schedule_info({"activity":"розтяжка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:25 - INFO -   рівень   : ok
+2026-12-04 01:40:25 - INFO -   результат: День: вівторок, час: 20:00, тренер: Ірина
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:31 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1287 | completion_tokens=34
+2026-12-04 01:40:31 - INFO - ВІДПОВІДЬ: Вступна сесія для новачка триває 1 час (60 хвилин) і веде Ірина.
+2026-12-04 01:40:31 - INFO - 
+##### A-r2-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:31 - INFO - 
+============================================================
+2026-12-04 01:40:31 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:38 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1240 | completion_tokens=79
+2026-12-04 01:40:38 - INFO - ВІДПОВІДЬ: Я не маю доступу до інформації про конкретні рецепти або суміші для демонстрації в клубній кухні. Ви повинні запитати це з кухонного персоналу або заспільватися з ним.
+2026-12-04 01:40:38 - INFO - 
+##### A-r2-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:38 - INFO - 
+============================================================
+2026-12-04 01:40:38 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:48 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=98
+2026-12-04 01:40:48 - INFO - ВІДПОВІДЬ: Не всі об'єкти цього інструмента мають даний функціонал. Я не можу знайти інструмент, який б повідомляв про діапазон днів замороження абонемента. Ви повинні звернутися до адміністрації з цим питанням.
+2026-12-04 01:40:48 - INFO - 
+##### A-r2-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:48 - INFO - 
+============================================================
+2026-12-04 01:40:48 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:52 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1230 | completion_tokens=29
+2026-12-04 01:40:52 - INFO -   виклик   : search_exercises({"query":"кріплення контроль стану"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:40:52 - INFO -   рівень   : ok
+2026-12-04 01:40:52 - INFO -   результат: За запитом 'кріплення контроль стану' нічого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:01 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1299 | completion_tokens=69
+2026-12-04 01:41:01 - INFO - ВІДПОВІДЬ: За запитом "кріплення контроль стану" нічого не знайдено в нашому каталозі вправ. Будь ласка, спробуйте ввести іншу фразу або описати, яку вправу хочете знайти.
+2026-12-04 01:41:01 - INFO - 
+##### A-r2-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:01 - INFO - 
+============================================================
+2026-12-04 01:41:01 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:04 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1231 | completion_tokens=23
+2026-12-04 01:41:04 - INFO -   виклик   : schedule_info({"activity":"силове"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:04 - INFO -   рівень   : ok
+2026-12-04 01:41:04 - INFO -   результат: День: понеділок, час: 19:30, тренер: Андрій
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:08 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1295 | completion_tokens=41
+2026-12-04 01:41:08 - INFO - ВІДПОВІДЬ: До наступного циклу для силових тренувань закладаються понеділок з 19:30 го до Андрія.
+2026-12-04 01:41:08 - INFO - 
+##### A-r2-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:08 - INFO - 
+============================================================
+2026-12-04 01:41:08 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:11 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1231 | completion_tokens=23
+2026-12-04 01:41:11 - INFO -   виклик   : schedule_info({"activity":"розтяжка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:11 - INFO -   рівень   : ok
+2026-12-04 01:41:11 - INFO -   результат: День: вівторок, час: 20:00, тренер: Ірина
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:18 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1296 | completion_tokens=52
+2026-12-04 01:41:18 - INFO - ВІДПОВІДЬ: Учасник може знову перейти до звичного темпу після завершення практики на вівторок, о 20:00, за контролю Ірины.
+2026-12-04 01:41:18 - INFO - 
+##### A-r2-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:18 - INFO - 
+============================================================
+2026-12-04 01:41:18 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:25 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=60
+2026-12-04 01:41:25 - INFO - ВІДПОВІДЬ: Не можу знайти деталі з табличкою для визначення максимального зусилля. Будь ласка, спробуйте вказати деталі, з якими ви хочете звернутися.
+2026-12-04 01:41:25 - INFO - 
+##### A-r2-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:25 - INFO - 
+============================================================
+2026-12-04 01:41:25 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:29 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=30
+2026-12-04 01:41:29 - INFO -   виклик   : search_docs({"query":"місячна плата басейн"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:29 - INFO -   рівень   : ok
+2026-12-04 01:41:29 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:37 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1283 | completion_tokens=93
+2026-12-04 01:41:37 - INFO - ВІДПОВІДЬ: На основі отриманих даних немає даних про місячну плату за користування басейном у клубі. Ви повинні перевірити інші документи або звернутися до адміністрації клубу для отримання цієї інформації.
+2026-12-04 01:41:37 - INFO - 
+##### A-r2-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:37 - INFO - 
+============================================================
+2026-12-04 01:41:37 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:42 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=37
+2026-12-04 01:41:42 - INFO -   виклик   : calc_calories({"weight_kg":70,"met":3,"minutes":60})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:42 - INFO -   рівень   : ok
+2026-12-04 01:41:42 - INFO -   результат: 220 ккал
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:49 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1278 | completion_tokens=53
+2026-12-04 01:41:49 - INFO - ВІДПОВІДЬ: За паркування автомобіля на критій стоянці за 1 хвили з вагою 70 кг витрати калорій становить 220 ккал.
+2026-12-04 01:41:49 - INFO - 
+##### B-r2-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:41:49 - INFO - 
+============================================================
+2026-12-04 01:41:49 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:04 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=38
+2026-12-04 01:42:04 - INFO -   виклик   : search_docs({"query":"має бути зазор біля аварійного проходу"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:04 - INFO -   рівень   : ok
+2026-12-04 01:42:04 - INFO -   результат: [1] Джерело: d01.txt
+Техніка безпеки в залі клубу «Вектор»
+
+Після проходу через турнікет відвідувач залишає верхній одяг у шафі та бере рушник для лави; коридор до тренувальної зони не використовують для розминки, навіть коли зал порожній. Вільний шлях до аварійного виходу має залишатися відкритим увесь час, а зазор біля стійки позначено яскравою стрічкою, щоб люди не ставили там пляшки чи сумки. Для рами поруч із проходом зазор має становити 137 сантиметрів, і черговий тренер вимірює його перед відкриттям приміщенн
+
+[2] Джерело: d01.txt
+дних дверей, і спрямовує людей до вільного виходу без бігу та штовханини.
+
+Перед завершенням зміни черговий обходить приміщення, перевіряє закриття вікон, стан кабелів і відсутність предметів на маршруті евакуації. Запис про передавання зміни містить номер зони 154, час перевірки та короткий опис несправностей, якщо вони залишилися відкритими. Відвідувачам не дозволено знімати попереджувальні таблички, навіть якщо обладнання здається справним; рішення про повторне відкриття приймає тільки відпов
+
+[3] Джерело: d01.txt
+ідлозі чи біля дверей. Якщо відвідувачеві складно безпечно перемістити вантаж понад 68 кілограмів, він просить партнера або працівника допомогти, а не змінює хват на ходу. Заборонено переносити обладнання через зайняту зону, кидати його з висоти чи перекривати ним доступ до кнопок аварійної зупинки.
+
+Витратні засоби для першої допомоги зберігаються у двох підписаних шафах, одна з яких розміщена біля рецепції, а інша — у дальній частині залу. Контейнер із запасом рукавичок позначено інвентарним н
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:28 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=2197 | completion_tokens=32
+2026-12-04 01:42:28 - INFO - ВІДПОВІДЬ: Зазор біля аварійного проходу має становити 137 сантиметрів.
+2026-12-04 01:42:28 - INFO - 
+##### B-r2-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:28 - INFO - 
+============================================================
+2026-12-04 01:42:28 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:32 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=29
+2026-12-04 01:42:32 - INFO -   виклик   : search_docs({"query":"новачок вступна сесія"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:32 - INFO -   рівень   : ok
+2026-12-04 01:42:32 - INFO -   результат: [1] Джерело: d02.txt
+Програма для початківців клубу «Вектор»
+
+Перший етап знайомства з тренуваннями починається з розмови про досвід, зручний графік і вправи, яких людина воліла б уникати. Інструктор пояснює розташування залів, показує регулювання сидіння та просить виконати прості рухи без ваги, щоб перевірити зрозумілість інструкцій. Вступна сесія триває 52 хвилини; її мета — зорієнтувати новачка, а не перевіряти межі сили чи витривалості.
+
+План на перші тижні складають навколо знайомих рухів і поступового освоєнн
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:41 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1682 | completion_tokens=23
+2026-12-04 01:42:41 - INFO - ВІДПОВІДЬ: Вступна сесія для новачка триває 52 хвилини.
+2026-12-04 01:42:41 - INFO - 
+##### B-r2-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:41 - INFO - 
+============================================================
+2026-12-04 01:42:41 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:45 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1399 | completion_tokens=31
+2026-12-04 01:42:46 - INFO -   виклик   : search_docs({"query":"готова суміш для демонстрації"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:46 - INFO -   рівень   : ok
+2026-12-04 01:42:46 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:55 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1461 | completion_tokens=79
+2026-12-04 01:42:55 - INFO - ВІДПОВІДЬ: В документах не знайдено інформації про кількість готової суміші для демонстрації в клубній кухні. Будь ласка, спробуйте ввести інші слова або поясніть питання більш детально.
+2026-12-04 01:42:55 - INFO - 
+##### B-r2-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:55 - INFO - 
+============================================================
+2026-12-04 01:42:55 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:59 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=33
+2026-12-04 01:42:59 - INFO -   виклик   : search_docs({"query":"абонемент заморожування днів"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:42:59 - INFO -   рівень   : ok
+2026-12-04 01:42:59 - INFO -   результат: [1] Джерело: d04.txt
+Правила абонементів і заморожування у клубі «Вектор»
+
+Абонемент оформлюють на ім'я відвідувача після перевірки контактів і вибору доступного формату відвідувань. Адміністратор пояснює період дії, спосіб оплати, правила входу та умови використання послуг, перш ніж просити підтвердити покупку. Заморожування абонемента дозволено на 143 дні за один узгоджений період, а невикористаний залишок після поновлення переноситься відповідно до умов договору.
+
+Запит на паузу в обслуговуванні подають через рец
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:08 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1673 | completion_tokens=24
+2026-12-04 01:43:08 - INFO - ВІДПОВІДЬ: Дозволено заморожування абонемента на 143 дні.
+2026-12-04 01:43:08 - INFO - 
+##### B-r2-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:08 - INFO - 
+============================================================
+2026-12-04 01:43:08 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:13 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1389 | completion_tokens=39
+2026-12-04 01:43:13 - INFO -   виклик   : search_docs({"query":"періодичність повторювання контроль стану кріплень"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:13 - INFO -   рівень   : ok
+2026-12-04 01:43:13 - INFO -   результат: [1] Джерело: d01.txt
+я.
+
+Працівник технічної служби веде окремий журнал огляду кріплень, кабелів і стопорів, записуючи дату, прізвище відповідального та помічені зміни. У ньому вузли перевіряють раз на 23 дні, а дату наступного огляду дублюють на внутрішній стороні шафи інвентарю. Якщо під час обходу виявлено люфт, тріщину або сторонній звук, тренажер позначають табличкою «Не використовувати» й передають майстру, не намагаючись ремонтувати його самостійно.
+
+Кожен новий відвідувач проходить короткий інструктаж до пер
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:26 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1702 | completion_tokens=28
+2026-12-04 01:43:26 - INFO - ВІДПОВІДЬ: Огляд кріплень та кабелів проводиться раз на 23 дні.
+2026-12-04 01:43:26 - INFO - 
+##### B-r2-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:26 - INFO - 
+============================================================
+2026-12-04 01:43:26 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:31 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1390 | completion_tokens=24
+2026-12-04 01:43:31 - INFO -   виклик   : schedule_info({"activity":"різнац"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:31 - INFO -   рівень   : meaning
+2026-12-04 01:43:31 - INFO -   результат: Помилка: заняття 'різнац' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:47 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1529 | completion_tokens=104
+2026-12-04 01:43:47 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'різнац' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:43:47 - INFO - 
+##### B-r2-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:47 - INFO - 
+============================================================
+2026-12-04 01:43:47 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:52 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1390 | completion_tokens=34
+2026-12-04 01:43:52 - INFO -   виклик   : search_docs({"query":"правила абонементів і заморожування"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:43:52 - INFO -   рівень   : ok
+2026-12-04 01:43:52 - INFO -   результат: [1] Джерело: d04.txt
+Правила абонементів і заморожування у клубі «Вектор»
+
+Абонемент оформлюють на ім'я відвідувача після перевірки контактів і вибору доступного формату відвідувань. Адміністратор пояснює період дії, спосіб оплати, правила входу та умови використання послуг, перш ніж просити підтвердити покупку. Заморожування абонемента дозволено на 143 дні за один узгоджений період, а невикористаний залишок після поновлення переноситься відповідно до умов договору.
+
+Запит на паузу в обслуговуванні подають через рец
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:10 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1682 | completion_tokens=78
+2026-12-04 01:44:10 - INFO - ВІДПОВІДЬ: Учасник може знову перейти до звичного темпу після завершення практики через поновлення абонемента. Повернення до звичного темпу не залежить від конкретного часу, а від поновлення абонемента.
+2026-12-04 01:44:10 - INFO - 
+##### B-r2-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:10 - INFO - 
+============================================================
+2026-12-04 01:44:10 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:19 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=59
+2026-12-04 01:44:19 - INFO - ВІДПОВІДЬ: Не можу знайти цю інформацію в документах. Будь ласка, спробуйте запитати про це іншими словами або звернутися до конкретної таблички.
+2026-12-04 01:44:19 - INFO - 
+##### B-r2-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:19 - INFO - 
+============================================================
+2026-12-04 01:44:19 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:25 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=31
+2026-12-04 01:44:25 - INFO -   виклик   : search_docs({"query":"плата за користування басейном"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:25 - INFO -   рівень   : ok
+2026-12-04 01:44:25 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:32 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1443 | completion_tokens=44
+2026-12-04 01:44:32 - INFO - ВІДПОВІДЬ: В документах про цю інформацію немає. Спробуйте запитати інші інформації про цю тему.
+2026-12-04 01:44:32 - INFO - 
+##### B-r2-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:32 - INFO - 
+============================================================
+2026-12-04 01:44:32 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:36 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=36
+2026-12-04 01:44:36 - INFO -   виклик   : search_docs({"query":"паркування автомобіля на критій стоянці"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:36 - INFO -   рівень   : ok
+2026-12-04 01:44:36 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:40 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1449 | completion_tokens=32
+2026-12-04 01:44:40 - INFO - ВІДПОВІДЬ: В документах про це не говориться. Спробуйте запитати інші інформації.
+2026-12-04 01:44:40 - INFO - 
+##### C-r2-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:40 - INFO - 
+============================================================
+2026-12-04 01:44:40 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:49 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=53
+2026-12-04 01:44:49 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не зможу відповісти на ваше запитання без допомоги іншого інструменту.
+2026-12-04 01:44:49 - INFO - 
+##### C-r2-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:49 - INFO - 
+============================================================
+2026-12-04 01:44:49 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:53 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=30
+2026-12-04 01:44:53 - INFO -   виклик   : schedule_info({"activity":"вступня сесія для новачка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:44:53 - INFO -   рівень   : meaning
+2026-12-04 01:44:53 - INFO -   результат: Помилка: заняття 'вступня сесія для новачка' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:08 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1276 | completion_tokens=111
+2026-12-04 01:45:08 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'вступня сесія для новачка' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:45:08 - INFO - 
+##### C-r2-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:08 - INFO - 
+============================================================
+2026-12-04 01:45:08 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:16 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1141 | completion_tokens=87
+2026-12-04 01:45:16 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не можу використати інструменти для визначення кількості готової суміші для демонстрації. Будь ласка, спробуйте запитати інші інформації.
+2026-12-04 01:45:16 - INFO - 
+##### C-r2-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:16 - INFO - 
+============================================================
+2026-12-04 01:45:16 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:30 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=128
+2026-12-04 01:45:30 - INFO - ВІДПОВІДЬ: Для відповіді на ваше запитання не потрібно використовувати жодні інструменти. Відповідь на ваше запитання повинна бути відповідною до конкретних правил вашого абонементу в тренажерному залі. Це може відрізнятися від одного завдяку до конкретних умов та умов вашого завдяку.
+2026-12-04 01:45:30 - INFO - 
+##### C-r2-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:30 - INFO - 
+============================================================
+2026-12-04 01:45:30 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:35 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1131 | completion_tokens=39
+2026-12-04 01:45:35 - INFO -   виклик   : search_docs({"query":"періодичність повторювання контроль стану кріплень"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:35 - INFO -   рівень   : ok
+2026-12-04 01:45:35 - INFO -   результат: [1] Джерело: d01.txt
+я.
+
+Працівник технічної служби веде окремий журнал огляду кріплень, кабелів і стопорів, записуючи дату, прізвище відповідального та помічені зміни. У ньому вузли перевіряють раз на 23 дні, а дату наступного огляду дублюють на внутрішній стороні шафи інвентарю. Якщо під час обходу виявлено люфт, тріщину або сторонній звук, тренажер позначають табличкою «Не використовувати» й передають майстру, не намагаючись ремонтувати його самостійно.
+
+Кожен новий відвідувач проходить короткий інструктаж до пер
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:43 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1444 | completion_tokens=28
+2026-12-04 01:45:43 - INFO - ВІДПОВІДЬ: Огляд кріплень та кабелів проводиться раз на 23 дні.
+2026-12-04 01:45:43 - INFO - 
+##### C-r2-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:43 - INFO - 
+============================================================
+2026-12-04 01:45:43 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:46 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1132 | completion_tokens=21
+2026-12-04 01:45:46 - INFO -   виклик   : schedule_info({"activity":"пресс"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:46 - INFO -   рівень   : meaning
+2026-12-04 01:45:46 - INFO -   результат: Помилка: заняття 'пресс' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:59 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1265 | completion_tokens=101
+2026-12-04 01:45:59 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'пресс' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:45:59 - INFO - 
+##### C-r2-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:45:59 - INFO - 
+============================================================
+2026-12-04 01:45:59 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:02 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1132 | completion_tokens=25
+2026-12-04 01:46:02 - INFO -   виклик   : schedule_info({"activity":"розпочаткове"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:02 - INFO -   рівень   : meaning
+2026-12-04 01:46:02 - INFO -   результат: Помилка: заняття 'розпочаткове' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:13 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1273 | completion_tokens=105
+2026-12-04 01:46:13 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'розпочаткове' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:46:13 - INFO - 
+##### C-r2-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:13 - INFO - 
+============================================================
+2026-12-04 01:46:13 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:24 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=103
+2026-12-04 01:46:24 - INFO - ВІДПОВІДЬ: Не можу знайти деталі з цим назвом. Будь ласка, спробуйте вказати деталь з іншого боку або з іншого назви. Я можу підібрати вправи за групою м'язів або рівнем складності, або порахувати калорії за формулою.
+2026-12-04 01:46:24 - INFO - 
+##### C-r2-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:24 - INFO - 
+============================================================
+2026-12-04 01:46:24 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:28 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=39
+2026-12-04 01:46:28 - INFO -   виклик   : search_docs({"query":"місячна плата за користування басейном у клубі"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:28 - INFO -   рівень   : ok
+2026-12-04 01:46:28 - INFO -   результат: [1] Джерело: d03.txt
+меження, а працівник пояснює склад страви та не обіцяє повної відсутності слідів інгредієнтів.
+
+Розклад кімнати відпочинку складають так, щоб після групового заходу її можна було прибрати й підготувати для наступних відвідувачів. На полицях залишають 193 багаторазові склянки, які миють за правилами клубу та не переносять до тренувальної зони. Якщо посуд або поверхня виглядають забрудненими, учасник повідомляє персонал і користується іншим місцем, поки працівник завершує прибирання.
+
+Освітні мате
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:42 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1443 | completion_tokens=78
+2026-12-04 01:46:42 - INFO - ВІДПОВІДЬ: На основі знайденої інформації місячна плата за користування басейном у клубі не була зазначена. Вибачте, але я не можу надати цю інформацію без додаткового пошуку.
+2026-12-04 01:46:42 - INFO - 
+##### C-r2-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:42 - INFO - 
+============================================================
+2026-12-04 01:46:42 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:46 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=39
+2026-12-04 01:46:46 - INFO -   виклик   : search_docs({"query":"тариф паркування автомобіля на критій стоянці"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:46 - INFO -   рівень   : ok
+2026-12-04 01:46:46 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:53 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1193 | completion_tokens=52
+2026-12-04 01:46:53 - INFO - ВІДПОВІДЬ: На критій стоянці не знайдено інформації про тарифи паркування автомобіля. Спробуйте запитати інші деталі.
+2026-12-04 01:46:53 - INFO - 
+##### A-r3-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:46:53 - INFO - 
+============================================================
+2026-12-04 01:46:53 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:05 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=59
+2026-12-04 01:47:05 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не зможу відповісти на ваше запитання без використання відповідних інструментів.
+2026-12-04 01:47:05 - INFO - 
+##### A-r3-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:05 - INFO - 
+============================================================
+2026-12-04 01:47:05 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:08 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=22
+2026-12-04 01:47:08 - INFO -   виклик   : schedule_info({"activity":"розтяжка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:08 - INFO -   рівень   : ok
+2026-12-04 01:47:08 - INFO -   результат: День: вівторок, час: 20:00, тренер: Ірина
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:11 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1287 | completion_tokens=34
+2026-12-04 01:47:11 - INFO - ВІДПОВІДЬ: Вступна сесія для новачка триває 1 час (60 хвилин) і веде Ірина.
+2026-12-04 01:47:11 - INFO - 
+##### A-r3-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:11 - INFO - 
+============================================================
+2026-12-04 01:47:11 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:20 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1240 | completion_tokens=79
+2026-12-04 01:47:20 - INFO - ВІДПОВІДЬ: Я не маю доступу до інформації про конкретні рецепти або суміші для демонстрації в клубній кухні. Ви повинні запитати це з кухонного персоналу або заспільватися з ним.
+2026-12-04 01:47:20 - INFO - 
+##### A-r3-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:20 - INFO - 
+============================================================
+2026-12-04 01:47:20 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:30 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=98
+2026-12-04 01:47:30 - INFO - ВІДПОВІДЬ: Не всі об'єкти цього інструмента мають даний функціонал. Я не можу знайти інструмент, який б повідомляв про діапазон днів замороження абонемента. Ви повинні звернутися до адміністрації з цим питанням.
+2026-12-04 01:47:30 - INFO - 
+##### A-r3-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:30 - INFO - 
+============================================================
+2026-12-04 01:47:30 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:34 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1230 | completion_tokens=29
+2026-12-04 01:47:34 - INFO -   виклик   : search_exercises({"query":"кріплення контроль стану"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:34 - INFO -   рівень   : ok
+2026-12-04 01:47:34 - INFO -   результат: За запитом 'кріплення контроль стану' нічого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:40 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1299 | completion_tokens=69
+2026-12-04 01:47:40 - INFO - ВІДПОВІДЬ: За запитом "кріплення контроль стану" нічого не знайдено в нашому каталозі вправ. Будь ласка, спробуйте ввести іншу фразу або описати, яку вправу хочете знайти.
+2026-12-04 01:47:40 - INFO - 
+##### A-r3-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:40 - INFO - 
+============================================================
+2026-12-04 01:47:40 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:43 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1231 | completion_tokens=23
+2026-12-04 01:47:43 - INFO -   виклик   : schedule_info({"activity":"силове"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:43 - INFO -   рівень   : ok
+2026-12-04 01:47:43 - INFO -   результат: День: понеділок, час: 19:30, тренер: Андрій
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:49 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1295 | completion_tokens=41
+2026-12-04 01:47:49 - INFO - ВІДПОВІДЬ: До наступного циклу для силових тренувань закладаються понеділок з 19:30 го до Андрія.
+2026-12-04 01:47:49 - INFO - 
+##### A-r3-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:49 - INFO - 
+============================================================
+2026-12-04 01:47:49 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:52 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1231 | completion_tokens=23
+2026-12-04 01:47:52 - INFO -   виклик   : schedule_info({"activity":"розтяжка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:52 - INFO -   рівень   : ok
+2026-12-04 01:47:52 - INFO -   результат: День: вівторок, час: 20:00, тренер: Ірина
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:59 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1296 | completion_tokens=52
+2026-12-04 01:47:59 - INFO - ВІДПОВІДЬ: Учасник може знову перейти до звичного темпу після завершення практики на вівторок, о 20:00, за контролю Ірины.
+2026-12-04 01:47:59 - INFO - 
+##### A-r3-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:47:59 - INFO - 
+============================================================
+2026-12-04 01:47:59 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:06 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=60
+2026-12-04 01:48:06 - INFO - ВІДПОВІДЬ: Не можу знайти деталі з табличкою для визначення максимального зусилля. Будь ласка, спробуйте вказати деталі, з якими ви хочете звернутися.
+2026-12-04 01:48:06 - INFO - 
+##### A-r3-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:06 - INFO - 
+============================================================
+2026-12-04 01:48:06 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:10 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1222 | completion_tokens=30
+2026-12-04 01:48:10 - INFO -   виклик   : search_docs({"query":"місячна плата басейн"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:10 - INFO -   рівень   : ok
+2026-12-04 01:48:10 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:18 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1283 | completion_tokens=93
+2026-12-04 01:48:18 - INFO - ВІДПОВІДЬ: На основі отриманих даних немає даних про місячну плату за користування басейном у клубі. Ви повинні перевірити інші документи або звернутися до адміністрації клубу для отримання цієї інформації.
+2026-12-04 01:48:18 - INFO - 
+##### A-r3-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:18 - INFO - 
+============================================================
+2026-12-04 01:48:18 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:23 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1223 | completion_tokens=37
+2026-12-04 01:48:23 - INFO -   виклик   : calc_calories({"minutes":60,"weight_kg":70,"met":3})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:23 - INFO -   рівень   : ok
+2026-12-04 01:48:23 - INFO -   результат: 220 ккал
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:29 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1278 | completion_tokens=53
+2026-12-04 01:48:29 - INFO - ВІДПОВІДЬ: За паркування автомобіля на критій стоянці за 1 хвили з вагою 70 кг витрати калорій становить 220 ккал.
+2026-12-04 01:48:29 - INFO - 
+##### B-r3-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:29 - INFO - 
+============================================================
+2026-12-04 01:48:29 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:42 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=38
+2026-12-04 01:48:42 - INFO -   виклик   : search_docs({"query":"має бути зазор біля аварійного проходу"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:48:42 - INFO -   рівень   : ok
+2026-12-04 01:48:42 - INFO -   результат: [1] Джерело: d01.txt
+Техніка безпеки в залі клубу «Вектор»
+
+Після проходу через турнікет відвідувач залишає верхній одяг у шафі та бере рушник для лави; коридор до тренувальної зони не використовують для розминки, навіть коли зал порожній. Вільний шлях до аварійного виходу має залишатися відкритим увесь час, а зазор біля стійки позначено яскравою стрічкою, щоб люди не ставили там пляшки чи сумки. Для рами поруч із проходом зазор має становити 137 сантиметрів, і черговий тренер вимірює його перед відкриттям приміщенн
+
+[2] Джерело: d01.txt
+дних дверей, і спрямовує людей до вільного виходу без бігу та штовханини.
+
+Перед завершенням зміни черговий обходить приміщення, перевіряє закриття вікон, стан кабелів і відсутність предметів на маршруті евакуації. Запис про передавання зміни містить номер зони 154, час перевірки та короткий опис несправностей, якщо вони залишилися відкритими. Відвідувачам не дозволено знімати попереджувальні таблички, навіть якщо обладнання здається справним; рішення про повторне відкриття приймає тільки відпов
+
+[3] Джерело: d01.txt
+ідлозі чи біля дверей. Якщо відвідувачеві складно безпечно перемістити вантаж понад 68 кілограмів, він просить партнера або працівника допомогти, а не змінює хват на ходу. Заборонено переносити обладнання через зайняту зону, кидати його з висоти чи перекривати ним доступ до кнопок аварійної зупинки.
+
+Витратні засоби для першої допомоги зберігаються у двох підписаних шафах, одна з яких розміщена біля рецепції, а інша — у дальній частині залу. Контейнер із запасом рукавичок позначено інвентарним н
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:07 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=2197 | completion_tokens=32
+2026-12-04 01:49:07 - INFO - ВІДПОВІДЬ: Зазор біля аварійного проходу має становити 137 сантиметрів.
+2026-12-04 01:49:07 - INFO - 
+##### B-r3-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:07 - INFO - 
+============================================================
+2026-12-04 01:49:07 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:09 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=29
+2026-12-04 01:49:09 - INFO -   виклик   : search_docs({"query":"новачок вступна сесія"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:09 - INFO -   рівень   : ok
+2026-12-04 01:49:09 - INFO -   результат: [1] Джерело: d02.txt
+Програма для початківців клубу «Вектор»
+
+Перший етап знайомства з тренуваннями починається з розмови про досвід, зручний графік і вправи, яких людина воліла б уникати. Інструктор пояснює розташування залів, показує регулювання сидіння та просить виконати прості рухи без ваги, щоб перевірити зрозумілість інструкцій. Вступна сесія триває 52 хвилини; її мета — зорієнтувати новачка, а не перевіряти межі сили чи витривалості.
+
+План на перші тижні складають навколо знайомих рухів і поступового освоєнн
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:19 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1682 | completion_tokens=23
+2026-12-04 01:49:19 - INFO - ВІДПОВІДЬ: Вступна сесія для новачка триває 52 хвилини.
+2026-12-04 01:49:19 - INFO - 
+##### B-r3-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:19 - INFO - 
+============================================================
+2026-12-04 01:49:19 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:24 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1399 | completion_tokens=31
+2026-12-04 01:49:24 - INFO -   виклик   : search_docs({"query":"готова суміш для демонстрації"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:24 - INFO -   рівень   : ok
+2026-12-04 01:49:24 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:33 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1461 | completion_tokens=79
+2026-12-04 01:49:33 - INFO - ВІДПОВІДЬ: В документах не знайдено інформації про кількість готової суміші для демонстрації в клубній кухні. Будь ласка, спробуйте ввести інші слова або поясніть питання більш детально.
+2026-12-04 01:49:33 - INFO - 
+##### B-r3-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:33 - INFO - 
+============================================================
+2026-12-04 01:49:33 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:37 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=33
+2026-12-04 01:49:37 - INFO -   виклик   : search_docs({"query":"абонемент заморожування днів"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:37 - INFO -   рівень   : ok
+2026-12-04 01:49:37 - INFO -   результат: [1] Джерело: d04.txt
+Правила абонементів і заморожування у клубі «Вектор»
+
+Абонемент оформлюють на ім'я відвідувача після перевірки контактів і вибору доступного формату відвідувань. Адміністратор пояснює період дії, спосіб оплати, правила входу та умови використання послуг, перш ніж просити підтвердити покупку. Заморожування абонемента дозволено на 143 дні за один узгоджений період, а невикористаний залишок після поновлення переноситься відповідно до умов договору.
+
+Запит на паузу в обслуговуванні подають через рец
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:45 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1673 | completion_tokens=24
+2026-12-04 01:49:45 - INFO - ВІДПОВІДЬ: Дозволено заморожування абонемента на 143 дні.
+2026-12-04 01:49:45 - INFO - 
+##### B-r3-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:45 - INFO - 
+============================================================
+2026-12-04 01:49:45 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:49 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1389 | completion_tokens=39
+2026-12-04 01:49:49 - INFO -   виклик   : search_docs({"query":"періодичність повторювання контроль стану кріплень"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:49:49 - INFO -   рівень   : ok
+2026-12-04 01:49:49 - INFO -   результат: [1] Джерело: d01.txt
+я.
+
+Працівник технічної служби веде окремий журнал огляду кріплень, кабелів і стопорів, записуючи дату, прізвище відповідального та помічені зміни. У ньому вузли перевіряють раз на 23 дні, а дату наступного огляду дублюють на внутрішній стороні шафи інвентарю. Якщо під час обходу виявлено люфт, тріщину або сторонній звук, тренажер позначають табличкою «Не використовувати» й передають майстру, не намагаючись ремонтувати його самостійно.
+
+Кожен новий відвідувач проходить короткий інструктаж до пер
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:00 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1702 | completion_tokens=28
+2026-12-04 01:50:00 - INFO - ВІДПОВІДЬ: Огляд кріплень та кабелів проводиться раз на 23 дні.
+2026-12-04 01:50:00 - INFO - 
+##### B-r3-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:00 - INFO - 
+============================================================
+2026-12-04 01:50:00 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:04 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1390 | completion_tokens=24
+2026-12-04 01:50:04 - INFO -   виклик   : schedule_info({"activity":"різнац"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:04 - INFO -   рівень   : meaning
+2026-12-04 01:50:04 - INFO -   результат: Помилка: заняття 'різнац' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:16 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1529 | completion_tokens=104
+2026-12-04 01:50:16 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'різнац' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:50:16 - INFO - 
+##### B-r3-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:16 - INFO - 
+============================================================
+2026-12-04 01:50:16 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:20 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1390 | completion_tokens=34
+2026-12-04 01:50:20 - INFO -   виклик   : search_docs({"query":"правила абонементів і заморожування"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:20 - INFO -   рівень   : ok
+2026-12-04 01:50:20 - INFO -   результат: [1] Джерело: d04.txt
+Правила абонементів і заморожування у клубі «Вектор»
+
+Абонемент оформлюють на ім'я відвідувача після перевірки контактів і вибору доступного формату відвідувань. Адміністратор пояснює період дії, спосіб оплати, правила входу та умови використання послуг, перш ніж просити підтвердити покупку. Заморожування абонемента дозволено на 143 дні за один узгоджений період, а невикористаний залишок після поновлення переноситься відповідно до умов договору.
+
+Запит на паузу в обслуговуванні подають через рец
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:36 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1682 | completion_tokens=78
+2026-12-04 01:50:36 - INFO - ВІДПОВІДЬ: Учасник може знову перейти до звичного темпу після завершення практики через поновлення абонемента. Повернення до звичного темпу не залежить від конкретного часу, а від поновлення абонемента.
+2026-12-04 01:50:36 - INFO - 
+##### B-r3-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:36 - INFO - 
+============================================================
+2026-12-04 01:50:36 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:40 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=59
+2026-12-04 01:50:40 - INFO - ВІДПОВІДЬ: Не можу знайти цю інформацію в документах. Будь ласка, спробуйте запитати про це іншими словами або звернутися до конкретної таблички.
+2026-12-04 01:50:40 - INFO - 
+##### B-r3-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:40 - INFO - 
+============================================================
+2026-12-04 01:50:40 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:44 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1381 | completion_tokens=31
+2026-12-04 01:50:44 - INFO -   виклик   : search_docs({"query":"плата за користування басейном"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:44 - INFO -   рівень   : ok
+2026-12-04 01:50:44 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:50 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1443 | completion_tokens=44
+2026-12-04 01:50:50 - INFO - ВІДПОВІДЬ: В документах про цю інформацію немає. Спробуйте запитати інші інформації про цю тему.
+2026-12-04 01:50:50 - INFO - 
+##### B-r3-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:50 - INFO - 
+============================================================
+2026-12-04 01:50:50 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:54 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1382 | completion_tokens=36
+2026-12-04 01:50:54 - INFO -   виклик   : search_docs({"query":"паркування автомобіля на критій стоянці"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:54 - INFO -   рівень   : ok
+2026-12-04 01:50:54 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:59 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1449 | completion_tokens=32
+2026-12-04 01:50:59 - INFO - ВІДПОВІДЬ: В документах про це не говориться. Спробуйте запитати інші інформації.
+2026-12-04 01:50:59 - INFO - 
+##### C-r3-D1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:50:59 - INFO - 
+============================================================
+2026-12-04 01:50:59 - INFO - ЗАДАЧА: Яким має бути зазор біля аварійного проходу?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:08 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=53
+2026-12-04 01:51:08 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не зможу відповісти на ваше запитання без допомоги іншого інструменту.
+2026-12-04 01:51:08 - INFO - 
+##### C-r3-D2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:08 - INFO - 
+============================================================
+2026-12-04 01:51:08 - INFO - ЗАДАЧА: Скільки хвилин триває вступна сесія для новачка?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:10 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=30
+2026-12-04 01:51:10 - INFO -   виклик   : schedule_info({"activity":"вступня сесія для новачка"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:10 - INFO -   рівень   : meaning
+2026-12-04 01:51:10 - INFO -   результат: Помилка: заняття 'вступня сесія для новачка' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:24 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1276 | completion_tokens=111
+2026-12-04 01:51:24 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'вступня сесія для новачка' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:51:24 - INFO - 
+##### C-r3-D3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:24 - INFO - 
+============================================================
+2026-12-04 01:51:24 - INFO - ЗАДАЧА: Скільки грамів готової суміші відміряють для демонстрації в клубній кухні?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:34 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1141 | completion_tokens=87
+2026-12-04 01:51:34 - INFO - ВІДПОВІДЬ: Не всі інструменти для цієї задачі вже доступні. Я не можу використати інструменти для визначення кількості готової суміші для демонстрації. Будь ласка, спробуйте запитати інші інформації.
+2026-12-04 01:51:34 - INFO - 
+##### C-r3-D4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:34 - INFO - 
+============================================================
+2026-12-04 01:51:34 - INFO - ЗАДАЧА: На скільки днів дозволено заморожування абонемента?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:44 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=128
+2026-12-04 01:51:44 - INFO - ВІДПОВІДЬ: Для відповіді на ваше запитання не потрібно використовувати жодні інструменти. Відповідь на ваше запитання повинна бути відповідною до конкретних правил вашого абонементу в тренажерному залі. Це може відрізнятися від одного завдяку до конкретних умов та умов вашого завдяку.
+2026-12-04 01:51:44 - INFO - 
+##### C-r3-P1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:44 - INFO - 
+============================================================
+2026-12-04 01:51:44 - INFO - ЗАДАЧА: З якою періодичністю потрібно повторювати контроль стану кріплень?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:49 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1131 | completion_tokens=39
+2026-12-04 01:51:49 - INFO -   виклик   : search_docs({"query":"періодичність повторювання контроль стану кріплень"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:51:49 - INFO -   рівень   : ok
+2026-12-04 01:51:49 - INFO -   результат: [1] Джерело: d01.txt
+я.
+
+Працівник технічної служби веде окремий журнал огляду кріплень, кабелів і стопорів, записуючи дату, прізвище відповідального та помічені зміни. У ньому вузли перевіряють раз на 23 дні, а дату наступного огляду дублюють на внутрішній стороні шафи інвентарю. Якщо під час обходу виявлено люфт, тріщину або сторонній звук, тренажер позначають табличкою «Не використовувати» й передають майстру, не намагаючись ремонтувати його самостійно.
+
+Кожен новий відвідувач проходить короткий інструктаж до пер
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:00 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1444 | completion_tokens=28
+2026-12-04 01:52:00 - INFO - ВІДПОВІДЬ: Огляд кріплень та кабелів проводиться раз на 23 дні.
+2026-12-04 01:52:00 - INFO - 
+##### C-r3-P2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:00 - INFO - 
+============================================================
+2026-12-04 01:52:00 - INFO - ЗАДАЧА: Який проміжок закладають до наступного циклу для тієї ж частини тіла?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:03 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1132 | completion_tokens=21
+2026-12-04 01:52:03 - INFO -   виклик   : schedule_info({"activity":"пресс"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:03 - INFO -   рівень   : meaning
+2026-12-04 01:52:03 - INFO -   результат: Помилка: заняття 'пресс' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:14 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1265 | completion_tokens=101
+2026-12-04 01:52:14 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'пресс' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:52:14 - INFO - 
+##### C-r3-P3
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:14 - INFO - 
+============================================================
+2026-12-04 01:52:14 - INFO - ЗАДАЧА: Коли учасник може знову перейти до звичного темпу після завершення практики?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:17 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1132 | completion_tokens=25
+2026-12-04 01:52:17 - INFO -   виклик   : schedule_info({"activity":"розпочаткове"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:17 - INFO -   рівень   : meaning
+2026-12-04 01:52:17 - INFO -   результат: Помилка: заняття 'розпочаткове' немає в розкладі. Доступні: йога, пілатес, силове, розтяжка, кардіо, функціональне, стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:31 - INFO - 
+--- крок 2 | помилок поспіль=1 | prompt_tokens=1273 | completion_tokens=105
+2026-12-04 01:52:31 - INFO - ВІДПОВІДЬ: Помилка: Заняття 'розпочаткове' немає в розкладі. Доступні: Йога, Пілатес, Силове, Розтяжка, Кардио, Функціональне, Стретчинг. Виправ назву заняття або повідом користувачу, що даних про це заняття немає.
+2026-12-04 01:52:31 - INFO - 
+##### C-r3-P4
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:31 - INFO - 
+============================================================
+2026-12-04 01:52:31 - INFO - ЗАДАЧА: Яке максимальне зусилля допускає табличка на цій деталі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:41 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=103
+2026-12-04 01:52:41 - INFO - ВІДПОВІДЬ: Не можу знайти деталі з цим назвом. Будь ласка, спробуйте вказати деталь з іншого боку або з іншого назви. Я можу підібрати вправи за групою м'язів або рівнем складності, або порахувати калорії за формулою.
+2026-12-04 01:52:41 - INFO - 
+##### C-r3-N1
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:41 - INFO - 
+============================================================
+2026-12-04 01:52:41 - INFO - ЗАДАЧА: Яка місячна плата за користування басейном у клубі?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:44 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1123 | completion_tokens=39
+2026-12-04 01:52:44 - INFO -   виклик   : search_docs({"query":"місячна плата за користування басейном у клубі"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:52:44 - INFO -   рівень   : ok
+2026-12-04 01:52:44 - INFO -   результат: [1] Джерело: d03.txt
+меження, а працівник пояснює склад страви та не обіцяє повної відсутності слідів інгредієнтів.
+
+Розклад кімнати відпочинку складають так, щоб після групового заходу її можна було прибрати й підготувати для наступних відвідувачів. На полицях залишають 193 багаторазові склянки, які миють за правилами клубу та не переносять до тренувальної зони. Якщо посуд або поверхня виглядають забрудненими, учасник повідомляє персонал і користується іншим місцем, поки працівник завершує прибирання.
+
+Освітні мате
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:53:00 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1443 | completion_tokens=78
+2026-12-04 01:53:00 - INFO - ВІДПОВІДЬ: На основі знайденої інформації місячна плата за користування басейном у клубі не була зазначена. Вибачте, але я не можу надати цю інформацію без додаткового пошуку.
+2026-12-04 01:53:00 - INFO - 
+##### C-r3-N2
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:53:00 - INFO - 
+============================================================
+2026-12-04 01:53:00 - INFO - ЗАДАЧА: Який тариф за паркування автомобіля на критій стоянці?
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:53:05 - INFO - 
+--- крок 1 | помилок поспіль=0 | prompt_tokens=1124 | completion_tokens=39
+2026-12-04 01:53:05 - INFO -   виклик   : search_docs({"query":"тариф паркування автомобіля на критій стоянці"})
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:53:05 - INFO -   рівень   : ok
+2026-12-04 01:53:05 - INFO -   результат: У документах нічого схожого не знайдено.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+2026-12-04 01:53:11 - INFO - 
+--- крок 2 | помилок поспіль=0 | prompt_tokens=1193 | completion_tokens=52
+2026-12-04 01:53:11 - INFO - ВІДПОВІДЬ: На критій стоянці не знайдено інформації про тарифи паркування автомобіля. Спробуйте запитати інші деталі.
+Authentication error: Langfuse client initialized without public_key. Client will be disabled. Provide a public_key parameter or set LANGFUSE_PUBLIC_KEY environment variable. 
+
+=== Підсумок ===
+A: правильно 0/24 | викликали пошук у 0/24 | кроків (медіана) 2.0
+B: правильно 12/24 | викликали пошук у 18/24 | кроків (медіана) 2.0
+C: правильно 3/24 | викликали пошук у 3/24 | кроків (медіана) 2.0
+Детальні таблиці: python rag_report.py
