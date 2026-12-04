@@ -1,0 +1,18 @@
+{
+  "run_id": "corrected_3072_none_r1",
+  "trace_name": "long-corrected_3072_none_r1",
+  "mode": "none",
+  "repeat": 1,
+  "tag": "corrected_3072",
+  "model": "qwen25-lab4-3072",
+  "num_ctx": 3072,
+  "compress": "none",
+  "use_state": false,
+  "use_cache": false,
+  "elapsed_seconds": 16.58,
+  "expected_total": 20716.67,
+  "answer": "GameNova X16 | DesignNova 16 | OfficeNova 14\n\nЦіни:\n- GameNova X16: 65000.0 грн\n- DesignNova 16: 58000.0 грн\n- OfficeNova 14: 11000.0 грн\n\nРозстрочки:\n- GameNova X16: 1650.0 грн на місяць, усього 19800.0 грн\n- DesignNova 16: 1650.0 грн на місяць, усього 19800.0 грн\n- OfficeNova 14: 1650.0 грн на місяць, усього 19800.0 грн\n\nВсього суми щомісячних платежів за всі шість ноутбуків: 52500.0 грн",
+  "correct": false,
+  "min_calls": 18,
+  "log_path": "logs\\corrected_3072_none_r1.log"
+}

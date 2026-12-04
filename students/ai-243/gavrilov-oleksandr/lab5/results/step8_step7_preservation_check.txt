@@ -1,0 +1,17 @@
+results/rag.csv: OK
+results/rag_auto.csv: OK
+results/step7_full_measurement.txt: OK
+results/step7_full_report.txt: OK
+results/step7_full_report_reviewed.txt: OK
+results/step7_pilot_B_r1.txt: OK
+results/step7_pilot_report_B_r1.txt: OK
+logs/rag_A-r1.log: OK
+logs/rag_A-r2.log: OK
+logs/rag_A-r3.log: OK
+logs/rag_B-r1.log: OK
+logs/rag_B-r1_pilot.log: OK
+logs/rag_B-r2.log: OK
+logs/rag_B-r3.log: OK
+logs/rag_C-r1.log: OK
+logs/rag_C-r2.log: OK
+logs/rag_C-r3.log: OK

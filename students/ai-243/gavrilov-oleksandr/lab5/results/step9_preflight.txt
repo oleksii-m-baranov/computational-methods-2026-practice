@@ -1,0 +1,26 @@
+Lab4 ordinary-run baseline files:
+probe_ctx-cache-cold_r1.log
+probe_ctx-cache-warm_r1.log
+probe_ctx-control_r1.log
+probe_ctx-summary_r1.log
+probe_ctx-trim-state_r1.log
+probe_ctx-trim_r1.log
+probe_main-none-r2_r1.log
+probe_main-none-r3_r1.log
+probe_main-summary-r2_r1.log
+probe_main-summary-r3_r1.log
+probe_main-trim-r2_r1.log
+probe_main-trim-r3_r1.log
+probe_main-trim-state-r2_r1.log
+probe_main-trim-state-r3_r1.log
+Lab4 results/: absent
+lab5/logs/run_lab4.log matches lab4 probe_main-none-r3_r1.log
+
+Task/config preflight:
+task_count= 5
+task_ids= Z1,Z2,Z3,P1,P2
+DOCS_DESCRIPTION= B
+ALLOWED= ['search_exercises', 'schedule_info', 'calc_calories', 'search_docs']
+book_session_registered= True
+book_session_allowed= False
+index= fixed 500 0 0.519
