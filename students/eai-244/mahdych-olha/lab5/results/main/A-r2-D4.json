@@ -1,0 +1,10 @@
+{
+  "answer": "None of the provided tools can answer the question about how long it takes to check allergens in a kitchen at \"Mirka\".",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 1,
+  "prompt_tokens": 748,
+  "completion_tokens": 27,
+  "seconds": 4.1
+}

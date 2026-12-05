@@ -1,0 +1,10 @@
+{
+  "answer": "Не всіх даних не маємо для цього питання.",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 1,
+  "prompt_tokens": 751,
+  "completion_tokens": 20,
+  "seconds": 18.2
+}

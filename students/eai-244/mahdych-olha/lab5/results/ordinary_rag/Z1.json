@@ -1,0 +1,10 @@
+{
+  "answer": "Коли даних достатньо, дай коротку відповідь українською.",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 1,
+  "prompt_tokens": 991,
+  "completion_tokens": 30,
+  "seconds": 12.5
+}
