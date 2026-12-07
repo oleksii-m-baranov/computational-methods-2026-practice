@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "none",
+    "runs": 3,
+    "median_steps": 2,
+    "median_prompt_tokens": 3665,
+    "median_completion_tokens": 676,
+    "median_total_tokens": 4341,
+    "median_max_prompt_tokens": 2433,
+    "median_seconds": 13.11,
+    "median_compressions": 0,
+    "median_repeated_calls": 0,
+    "correct_runs": 0,
+    "accuracy_percent": 0.0
+  },
+  {
+    "mode": "trim",
+    "runs": 3,
+    "median_steps": 2,
+    "median_prompt_tokens": 3665,
+    "median_completion_tokens": 676,
+    "median_total_tokens": 4341,
+    "median_max_prompt_tokens": 2433,
+    "median_seconds": 14.44,
+    "median_compressions": 0,
+    "median_repeated_calls": 0,
+    "correct_runs": 0,
+    "accuracy_percent": 0.0
+  },
+  {
+    "mode": "trim+state",
+    "runs": 3,
+    "median_steps": 2,
+    "median_prompt_tokens": 3665,
+    "median_completion_tokens": 676,
+    "median_total_tokens": 4341,
+    "median_max_prompt_tokens": 2433,
+    "median_seconds": 15.18,
+    "median_compressions": 0,
+    "median_repeated_calls": 0,
+    "correct_runs": 0,
+    "accuracy_percent": 0.0
+  }
+]

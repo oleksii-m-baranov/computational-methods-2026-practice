@@ -1,0 +1,17 @@
+[
+  {
+    "tool": "search_docs",
+    "arguments": "{\"query\":\"StudyNova 14 cloud backup subscription price\"}",
+    "result": "У документах нічого схожого не знайдено."
+  },
+  {
+    "tool": "laptop_info",
+    "arguments": "{\"model\":\"StudyNova 14\"}",
+    "result": "Ціна: 22000 грн, на складі: 5 шт., гарантія: 24 міс."
+  },
+  {
+    "tool": "calc_installment",
+    "arguments": "{\"price\":22000,\"months\":12,\"overpay_percent\":0}",
+    "result": "1833.33 грн на місяць, усього 22000.0 грн"
+  }
+]
