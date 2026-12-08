@@ -1,0 +1,10 @@
+{
+  "answer": "Калорійність риси на 100 г: 375 ккал.",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 2,
+  "prompt_tokens": 1775,
+  "completion_tokens": 47,
+  "seconds": 7.8
+}

@@ -1,0 +1,10 @@
+{
+  "answer": "",
+  "trace": [],
+  "metrics_complete": true,
+  "status": "final",
+  "steps": 1,
+  "prompt_tokens": 1015,
+  "completion_tokens": 49,
+  "seconds": 6.9
+}

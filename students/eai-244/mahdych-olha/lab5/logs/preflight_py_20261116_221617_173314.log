@@ -1,0 +1,13 @@
+Python: 3.12.2
+openai 3.51.0
+pydantic 2.14.3
+python-dotenv 1.2.4
+langfuse 5.2.0
+numpy 2.5.5
+faiss-cpu 1.16.0
+Модель чату: qwen25-lab4-4k-rp11 ; вікно: 4096
+Модель ембедингів: bge-m3
+qwen25-lab4-4k-rp11 : доступна
+bge-m3 : доступна
+Langfuse: підключення успішне; ключі приховані
+PREFLIGHT OK
