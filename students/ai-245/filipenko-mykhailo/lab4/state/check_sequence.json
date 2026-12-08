@@ -1,0 +1,32 @@
+[
+  {
+    "tool": "search_laptops",
+    "args": {
+      "query": "StudyNova 14"
+    },
+    "result": "StudyNova 14"
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "StudyNova 14"
+    },
+    "result": "Ціна: 22000 грн, на складі: 5 шт., гарантія: 24 міс."
+  },
+  {
+    "tool": "laptop_info",
+    "args": {
+      "model": "StudyNova 14"
+    },
+    "result": "Ціна: 22000 грн, на складі: 5 шт., гарантія: 24 міс."
+  },
+  {
+    "tool": "calc_installment",
+    "args": {
+      "months": 12,
+      "overpay_percent": 10,
+      "price": 22000
+    },
+    "result": "2016.67 грн на місяць, усього 24200.0 грн"
+  }
+]
