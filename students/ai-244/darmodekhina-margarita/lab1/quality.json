@@ -1,0 +1,28 @@
+{
+  "qwen3:4b": {
+    "1_fact": [
+      "2015",
+      "2015"
+    ],
+    "2_format": [
+      "{\"agreement\": \"Paris Climate Agreement\", \"year\": 2015, \"city\": \"Paris\"}",
+      "{\"agreement\": \"Паризька кліматична угоду\", \"year\": 2015, \"city\": \"Париж\"}"
+    ],
+    "3_summary": [
+      "У 2024 році місто переробило 42% побутових відходів і вивезло 58% на полігон. Зменшення викидів CO2 склало 14 500 тонн порівняно з попереднім роком.",
+      "У 2024 році місто переробило 42% побутових відходів та вивезло 58% на полігон. Зменшення викидів CO2 склало 14 500 тонн порівняно з попереднім роком."
+    ],
+    "4_code": [
+      "def sort_waste(item: str) -> str:\n    if 'пластик' in item:\n        return 'пластик'\n    elif 'скло' in item:\n        return 'скло'\n    elif 'папір' in item:\n        return 'папір'\n    elif 'органіка' in item:\n        return 'органіка'\n    return 'змішане'",
+      "[TIMEOUT/ERROR: Request timed out.]"
+    ],
+    "5_logic": [
+      "[TIMEOUT/ERROR: Request timed out.]",
+      "[TIMEOUT/ERROR: Request timed out.]"
+    ],
+    "6_language": [
+      "[TIMEOUT/ERROR: Request timed out.]",
+      "[TIMEOUT/ERROR: Request timed out.]"
+    ]
+  }
+}
