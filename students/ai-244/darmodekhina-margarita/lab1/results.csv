@@ -1,0 +1,4 @@
+provider,model,prompt,ttft_s,total_s,chars_per_s
+local_qwen,qwen3:4b,short,64.23,64.378,0.2
+local_qwen,qwen3:4b,medium,112.092,122.272,1.9
+local_qwen,qwen3:4b,long,148.862,176.442,8.6
