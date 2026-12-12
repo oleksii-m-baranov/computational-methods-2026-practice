@@ -1,0 +1,7 @@
+provider,model,prompt,ttft_s,total_s,chars_per_s
+local,llama3.2:3b,short,2.086,2.168,11.1
+local,llama3.2:3b,medium,2.085,2.972,142.7
+local,llama3.2:3b,long,2.103,6.085,308.8
+cloud,gemini-3.5-flash-lite,short,2.379,2.471,11.3
+cloud,gemini-3.5-flash-lite,medium,4.798,5.302,86.2
+cloud,gemini-3.5-flash-lite,long,1.921,6.162,523.1
